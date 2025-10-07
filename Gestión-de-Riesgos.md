@@ -16,13 +16,13 @@
 13. Requisitos (o criterios de aceptación) mal definidos
 14. Alta dependencia de IAs generativas
 
-| **Gravedad \\ Probabilidad** | **Frecuente (F)** | **Probable (P)** | **Ocasional (O)** | **Remoto (R)** | **Improbable (I)** |
+| **Gravedad \\ Probabilidad** | **Frecuente** | **Probable** | **Ocasional** | **Remoto** | **Improbable** |
 |-------------------------------|:-----------------:|:----------------:|:-----------------:|:---------------:|:------------------:|
-| **Catastrófico (Cat)** | 1 | 2 | 3 | 4 | 5 |
-| **Crítico (Crit)** |  |  |  |  | 6 |
-| **Serio (S)** |  | 8 | 7 | 9 |  |
-| **Menor (M)** | 10, 12 |  | 11 |  |  |
-| **Despreciable (N)** | 14 |  | 13 |  |  |
+| **Catastrófico** | 1 | 2 | 3 | 4 | 5 |
+| **Crítico** |  |  |  |  | 6 |
+| **Serio** |  | 8 | 7 | 9 |  |
+| **Menor** | 10, 12 |  | 11 |  |  |
+| **Despreciable** | 14 |  | 13 |  |  |
 
 ## 3. Reducción, supervisión y gestión del riesgo
 ### 3.1 Riesgo 1 - Falta de conocimientos extensos en cualquiera de los lenguajes utilizados
