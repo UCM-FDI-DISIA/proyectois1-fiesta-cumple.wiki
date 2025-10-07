@@ -18,6 +18,14 @@
 
 <img width="907" height="317" alt="image" src="https://github.com/user-attachments/assets/c33c369d-1515-4133-bed2-7d55096055a3" />
 
+| **Gravedad \\ Probabilidad** | **Frecuente** | **Probable** | **Ocasional** | **Remoto** | **Improbable** |
+|-------------------------------|:-------------:|:-------------:|:--------------:|:-----------:|:---------------:|
+| **Catastrófico** |  |  |  |  |  |
+| **Crítico**       |  |  |  |  |  |
+| **Serio**         |  |  |  |  |  |
+| **Menor**         |  |  |  |  |  |
+| **Despreciable**  |  |  |  |  |  |
+
 
 3. Reducción, supervisión y gestión del riesgo
 
