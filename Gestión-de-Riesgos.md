@@ -43,15 +43,15 @@
 
 ### 3.4 Riesgo 4 - Incapacidad para poder comunicar dos usuarios entre ellos a través de un servidor
 
-**3.4.1 Reducción:** Emplear frameworks y APIs conocidas (por ejemplo, sockets de alto nivel o servicios de backend gestionado) y probar la comunicación desde etapas tempranas.
+**3.4.1 Reducción:** Empezar pronto con las pruebas de comunicación entre usuarios y usar ejemplos o plantillas sencillas para entender cómo funciona la conexión. Dividir esta parte en pequeñas tareas para detectar problemas rápidamente.
 
-**3.4.2 Supervisión:** Monitorizar la estabilidad del servidor en cada sprint e incluir pruebas automatizadas de conexión entre clientes.
+**3.4.2 Supervisión:** Comprobar en cada sprint que los usuarios pueden conectarse y enviarse información básica. Hacer pruebas periódicas para asegurarse de que sigue funcionando.
 
-**3.4.3 Gestión:** Implementar una alternativa de comunicación indirecta (por ejemplo, intercambio de datos asíncrono o mensajes locales) para mantener la funcionalidad básica del proyecto.
+**3.4.3 Gestión:** Si la comunicación directa entre usuarios no funciona, optar por una versión más simple (por ejemplo, que los datos se intercambien de forma local o simulada) para que el juego o la aplicación siga siendo funcional.
 
 ### 3.5 Riesgo 5 - Que se repita otro apagón durante una sesión crítica de programación
 
-**3.5.1 Reducción:** Trabajar en entornos con respaldo energético (baterías portátiles, portátiles con autonomía suficiente) y realizar commits frecuentes al repositorio remoto.
+**3.5.1 Reducción:** Trabajar en entornos con respaldo energético (como portátiles con autonomía suficiente) y realizar commits frecuentes al repositorio remoto.
 
 **3.5.2 Supervisión:** Verificar regularmente que el trabajo se sincroniza correctamente con GitHub y que ningún miembro depende exclusivamente de un entorno local.
 
@@ -59,15 +59,15 @@
 
 ### 3.10 Riesgo 10 - Planificar sprints con tamaños de tareas poco realistas
 
-**3.10.1 Reducción:** Realizar una estimación colaborativa de tiempos usando técnicas como Planning Poker y basarse en la velocidad observada de sprints anteriores.
+**3.10.1 Reducción:** Realizar una estimación colaborativa de tiempos y basarse en la velocidad observada de sprints anteriores usando nuestra sección de "Calendario".
 
-**3.10.2 Supervisión:** Revisar al final de cada sprint el grado de cumplimiento de tareas y ajustar el tamaño de los siguientes en función del rendimiento real.
+**3.10.2 Supervisión:** Revisar al final de cada sprint el cumplimiento de tareas y ajustar el tamaño de los siguientes en función del rendimiento real.
 
-**3.10.3 Gestión:** Si se detecta una desviación considerable, reestructurar el backlog priorizando funcionalidades críticas y aplazando tareas accesorias.
+**3.10.3 Gestión:** Si se detecta una desviación considerable, reestructurar el backlog priorizando funcionalidades "Must" y aplazando tareas "Should" o "Won't".
 
 ### 3.13 Riesgo 13 - Requisitos (o criterios de aceptación) mal definidos
 
-**3.13.1 Reducción:** Aclarar los requisitos con el cliente o responsable antes de comenzar el desarrollo, documentándolos claramente y validándolos en reuniones de equipo.
+**3.13.1 Reducción:** Asegurar una definición clara y consensuada de los requisitos dentro del equipo, revisándolos conjuntamente antes de iniciar cada sprint. Documentar las funcionalidades acordadas en la wiki y validar su coherencia con los objetivos generales del proyecto.
 
 **3.13.2 Supervisión:** Revisar la coherencia de los criterios de aceptación en cada iteración y comprobar que los entregables cumplen con ellos.
 
