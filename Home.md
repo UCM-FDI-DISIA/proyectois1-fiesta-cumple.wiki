@@ -1,1 +1,1 @@
-Welcome to the proyectois1-fiesta-cumple wiki!
+Bienvenido al proyecto de IS1 de fiesta cumple!
