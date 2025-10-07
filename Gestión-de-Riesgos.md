@@ -30,10 +30,10 @@
 
 ## 3. Reducción, supervisión y gestión del riesgo
 
-# 3.1 Riesgo k-ésimo
-# - 3.k.1 Reducción.
-# - 3.k.2 Supervisión.
-# - 3.k.3 Gestión.
+### 3.1 Riesgo k-ésimo
+### - 3.k.1 Reducción.
+### - 3.k.2 Supervisión.
+### - 3.k.3 Gestión.
 
 ## 4. Planificación temporal
 
