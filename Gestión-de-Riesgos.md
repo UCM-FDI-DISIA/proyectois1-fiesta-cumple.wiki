@@ -1,24 +1,24 @@
 ## 1. Introducción
 
 ## 2. Priorización de riesgos del proyecto
-1. Falta de conocimientos extensos en cualquiera de los lenguajes utilizados — F / Cat
-2. No poder implementar la parte de juegos cooperativos en línea — P / Cat
-3. Falta de tiempo para poder desarrollar el software necesario en el cuatrimestre — O / Cat
-4. Incapacidad para poder comunicar dos usuarios entre ellos a través de un servidor — R / Cat
-5. Que se repita otro apagón durante una sesión crítica de programación — I / Cat
+1. Falta de conocimientos extensos en cualquiera de los lenguajes utilizados
+2. No poder implementar la parte de juegos cooperativos en línea
+3. Falta de tiempo para poder desarrollar el software necesario en el cuatrimestre
+4. Incapacidad para poder comunicar dos usuarios entre ellos a través de un servidor
+5. Que se repita otro apagón durante una sesión crítica de programación
 
-6. Que un miembro del equipo deje la carrera — I / Crit
+6. Que un miembro del equipo deje la carrera
 
-7. Ausencia de uno o varios miembros del equipo por enfermedad — O / S
-8. Desarrollo de funcionalidades incorrecto — P / S
-9. Todo el equipo tenga menos tiempo por motivo de exámenes o entregas — R / S
+7. Ausencia de uno o varios miembros del equipo por enfermedad
+8. Desarrollo de funcionalidades incorrecto
+9. Todo el equipo tenga menos tiempo por motivo de exámenes o entregas
 
-10. Planificar sprints con tamaños de tareas poco realistas — F / M
-11. Errores de compatibilidad entre el código de cada miembro del equipo — O / M
-12. Mala estimación del tiempo necesario para desarrollar o el tamaño de una historia de usuario — F / M
+10. Planificar sprints con tamaños de tareas poco realistas
+11. Errores de compatibilidad entre el código de cada miembro del equipo
+12. Mala estimación del tiempo necesario para desarrollar o el tamaño de una historia de usuario
 
-13. Requisitos (o criterios de aceptación) mal definidos — O / N
-14. Alta dependencia de IAs generativas — F / N
+13. Requisitos (o criterios de aceptación) mal definidos
+14. Alta dependencia de IAs generativas
 
 | **Gravedad \\ Probabilidad** | **Frecuente (F)** | **Probable (P)** | **Ocasional (O)** | **Remoto (R)** | **Improbable (I)** |
 |-------------------------------|:-----------------:|:----------------:|:-----------------:|:---------------:|:------------------:|
