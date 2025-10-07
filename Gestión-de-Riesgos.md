@@ -6,17 +6,13 @@
 3. Falta de tiempo para poder desarrollar el software necesario en el cuatrimestre
 4. Incapacidad para poder comunicar dos usuarios entre ellos a través de un servidor
 5. Que se repita otro apagón durante una sesión crítica de programación
-
 6. Que un miembro del equipo deje la carrera
-
 7. Ausencia de uno o varios miembros del equipo por enfermedad
 8. Desarrollo de funcionalidades incorrecto
 9. Todo el equipo tenga menos tiempo por motivo de exámenes o entregas
-
 10. Planificar sprints con tamaños de tareas poco realistas
 11. Errores de compatibilidad entre el código de cada miembro del equipo
 12. Mala estimación del tiempo necesario para desarrollar o el tamaño de una historia de usuario
-
 13. Requisitos (o criterios de aceptación) mal definidos
 14. Alta dependencia de IAs generativas
 
