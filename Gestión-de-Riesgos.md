@@ -1,4 +1,5 @@
 ## 1. Introducción
+Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y mitigar los posibles eventos que puedan afectar al desarrollo de nuestro proyecto. Esta sección describe los principales riesgos detectados, su probabilidad y gravedad, así como las medidas de reducción, supervisión y gestión propuestas, con el fin de aumentar la credibilidad y profesionalidad de nuestro producto.
 
 ## 2. Priorización de riesgos del proyecto
 1. Falta de conocimientos extensos en cualquiera de los lenguajes utilizados
