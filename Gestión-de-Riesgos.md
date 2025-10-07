@@ -1,21 +1,20 @@
 1. Introducción
 
 2. Priorización de riesgos del proyecto
-- Que un miembro del equipo deje la carrera
-- Falta de conocimientos extensos en cualquiera de los lenguajes utilizados
-- Ausencia de uno o varios miembros del equipo por enfermedad
-- No poder implementar la parte de juegos cooperativos en línea
-- Falta de tiempo para poder desarrollar el software necesario en el cuatrimestre
-- Planificar sprints con tamaños de tareas poco realistas
-- Desarrollo de funcionalidades incorrecto
-- Requisitos (o criterios de aceptación) mal definidos
-- Errores de compatibilidad entre el código de cada miembro del equipo
-- Alta dependencia de IAs generativas
-- Todo el equipo tenga menos tiempo por motivo de exámenes o entregas
-- Incapacidad para poder comunicar dos usuarios entre ellos a través de un servidor
-- Que se repita otro apagón durante una sesión crítica de programación
-- Mala estimación del tiempo necesario para desarrollar una historia de usuario
-- Mala estimación del tamaño de una historia de usuario
+- Que un miembro del equipo deje la carrera I / Crit
+- Falta de conocimientos extensos en cualquiera de los lenguajes utilizados F / Cat
+- Ausencia de uno o varios miembros del equipo por enfermedad O / S
+- No poder implementar la parte de juegos cooperativos en línea P / Cat
+- Falta de tiempo para poder desarrollar el software necesario en el cuatrimestre O / Cat
+- Planificar sprints con tamaños de tareas poco realistas F / M
+- Desarrollo de funcionalidades incorrecto P / S
+- Requisitos (o criterios de aceptación) mal definidos O / N
+- Errores de compatibilidad entre el código de cada miembro del equipo O / M
+- Alta dependencia de IAs generativas F / N
+- Todo el equipo tenga menos tiempo por motivo de exámenes o entregas R / S
+- Incapacidad para poder comunicar dos usuarios entre ellos a través de un servidor R / Cat
+- Que se repita otro apagón durante una sesión crítica de programación I / Cat
+- Mala estimación del tiempo necesario para desarrollar o el tamaño de una historia de usuario F / M
 
 3. Reducción, supervisión y gestión del riesgo
 
