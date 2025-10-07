@@ -16,6 +16,9 @@
 - Que se repita otro apagón durante una sesión crítica de programación I / Cat
 - Mala estimación del tiempo necesario para desarrollar o el tamaño de una historia de usuario F / M
 
+<img width="907" height="317" alt="image" src="https://github.com/user-attachments/assets/c33c369d-1515-4133-bed2-7d55096055a3" />
+
+
 3. Reducción, supervisión y gestión del riesgo
 
 3.1 Riesgo k-ésimo
