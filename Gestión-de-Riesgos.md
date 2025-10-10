@@ -19,14 +19,15 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 15. Poca frecuencia de _commits_, que se traduce en una gran dificultad a la hora de hacer _merges_
 16. Que nuestro scrum master (el profesor) sufra una baja laboral
 17. Que la visión del proyecto sufra muchos cambios
+18. Que alguno de los integrantes del proyecto no pueda acceder a entornos de programación como el Visual Studio
 
 | **Gravedad \\ Probabilidad** | **Frecuente** | **Probable** | **Ocasional** | **Remoto** | **Improbable** |
 |-------------------------------|:-----------------:|:----------------:|:-----------------:|:---------------:|:------------------:|
 | **Catastrófico** | 1 | 2 | 3 | 4 | 5 |
-| **Crítico** |  | 15 | 17 | 16 | 6 |
-| **Serio** | 12 | 8 | 7 | 9 |  |
-| **Menor** | 10 |  | 11 |  |  |
-| **Despreciable** | 14 |  | 13 |  |  |
+| **Crítico** | 12 | 15 | 17 | 16 | 6 |
+| **Serio** | 10 | 8 | 7 | 9 |  |
+| **Menor** | 14 |  | 11 |  |  |
+| **Despreciable** |  |  | 13 |  | 18 |
 
 ## 3. Reducción, supervisión y gestión del riesgo
 ### 3.1 Riesgo 1 - Falta de conocimientos extensos en cualquiera de los lenguajes utilizados
