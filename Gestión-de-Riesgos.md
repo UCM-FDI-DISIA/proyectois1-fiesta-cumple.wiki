@@ -73,5 +73,6 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 
 ## 4. Planificación temporal
+Para poder controlar y evitar los riesgos seleccionados, al inicio de los sprints revisaremos el estado de dichos riesgos para poder actuar en caso de que alguno esté sucediendo. Esto se hará a la vez que la retrospectiva y la planificación del sprint, cada dos viernes después de clase.
 
 ## 5. Resumen
