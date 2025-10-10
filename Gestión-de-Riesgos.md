@@ -54,21 +54,13 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 **3.3.3 Gestión:** Si se detecta retraso significativo, reducir el alcance del proyecto eliminando funcionalidades secundarias o simplificando características sin comprometer la funcionalidad principal, priorizando funciones clasificadas como _Must_
 
-### 3.10 Riesgo 10 - Planificar sprints con tamaños de tareas poco realistas
-
-**3.10.1 Reducción:** Realizar una estimación colaborativa de tiempos y basarse en la velocidad observada de sprints anteriores usando nuestra sección de "Calendario".
-
-**3.10.2 Supervisión:** Revisar al final de cada sprint el cumplimiento de tareas y ajustar el tamaño de los siguientes en función del rendimiento real.
-
-**3.10.3 Gestión:** Si se detecta una desviación considerable, reestructurar el backlog priorizando funcionalidades "Must" y aplazando tareas "Should" o "Won't".
-
 ### 3.6 Riesgo 6 - Mala estimación del tiempo necesario o el tamaño de desarrollo de una historia de usuario
 
-**3.6.1 Reducción:** Usar técnicas de estimación en grupo (como *Planning Poker* o comparación con tareas anteriores) y basarse en datos de sprints previos para mejorar la precisión.
+**3.6.1 Reducción:** Realizar una estimación colaborativa de tiempos y basarse en la velocidad observada de sprints anteriores usando nuestra sección de "Calendario".
 
 **3.6.2 Supervisión:** Evaluar al final de cada sprint si las estimaciones fueron realistas y ajustar la metodología en función de los resultados obtenidos.
 
-**3.6.3 Gestión:** Si se repiten desviaciones grandes, reestructurar las historias de usuario dividiéndolas en tareas más pequeñas o ajustando la velocidad de trabajo del equipo.
+**3.6.3 Gestión:** Si se detecta una desviación considerable, reestructurar el backlog priorizando funcionalidades "Must" y aplazando tareas "Should" o "Won't".
 
 ### 3.7 Riesgo 7 - Poca frecuencia de commits, que se traduce en una gran dificultad a la hora de hacer merges
 
