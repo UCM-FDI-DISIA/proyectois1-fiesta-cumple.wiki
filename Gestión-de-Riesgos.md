@@ -18,11 +18,12 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 14. Alta dependencia de IAs generativas
 15. Poca frecuencia de _commits_, que se traduce en una gran dificultad a la hora de hacer _merges_
 16. Que nuestro scrum master (el profesor) sufra una baja laboral
+17. Que la visión del proyecto sufra muchos cambios
 
 | **Gravedad \\ Probabilidad** | **Frecuente** | **Probable** | **Ocasional** | **Remoto** | **Improbable** |
 |-------------------------------|:-----------------:|:----------------:|:-----------------:|:---------------:|:------------------:|
 | **Catastrófico** | 1 | 2 | 3 | 4 | 5 |
-| **Crítico** |  | 15 |  | 16 | 6 |
+| **Crítico** |  | 15 | 17 | 16 | 6 |
 | **Serio** | 12 | 8 | 7 | 9 |  |
 | **Menor** | 10 |  | 11 |  |  |
 | **Despreciable** | 14 |  | 13 |  |  |
