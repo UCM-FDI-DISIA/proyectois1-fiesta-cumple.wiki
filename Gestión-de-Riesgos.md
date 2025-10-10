@@ -13,7 +13,7 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 9. Todo el equipo tenga menos tiempo por motivo de exámenes o entregas
 10. Planificar sprints con tamaños de tareas poco realistas
 11. Errores de compatibilidad entre el código de cada miembro del equipo
-12. Mala estimación del tiempo necesario para desarrollar o el tamaño de una historia de usuario
+12. Mala estimación del tiempo necesario o el tamaño de desarrollo de una historia de usuario
 13. Requisitos (o criterios de aceptación) mal definidos
 14. Alta dependencia de IAs generativas
 
@@ -21,8 +21,8 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 |-------------------------------|:-----------------:|:----------------:|:-----------------:|:---------------:|:------------------:|
 | **Catastrófico** | 1 | 2 | 3 | 4 | 5 |
 | **Crítico** |  |  |  |  | 6 |
-| **Serio** |  | 8 | 7 | 9 |  |
-| **Menor** | 10, 12 |  | 11 |  |  |
+| **Serio** | 12 | 8 | 7 | 9 |  |
+| **Menor** | 10 |  | 11 |  |  |
 | **Despreciable** | 14 |  | 13 |  |  |
 
 ## 3. Reducción, supervisión y gestión del riesgo
