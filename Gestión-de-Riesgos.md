@@ -46,37 +46,39 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 **3.2.3 Gestión:** Si el sistema cooperativo no se logra implementar a tiempo, ofrecer una versión alternativa offline o de turnos locales que mantenga la jugabilidad esencial.
 
-### 3.4 Riesgo 4 - Incapacidad para poder comunicar dos usuarios entre ellos a través de un servidor
-
-**3.4.1 Reducción:** Empezar pronto con las pruebas de comunicación entre usuarios y usar ejemplos o plantillas sencillas para entender cómo funciona la conexión. Dividir esta parte en pequeñas tareas para detectar problemas rápidamente.
-
-**3.4.2 Supervisión:** Comprobar en cada sprint que los usuarios pueden conectarse y enviarse información básica. Hacer pruebas periódicas para asegurarse de que sigue funcionando.
-
-**3.4.3 Gestión:** Si la comunicación directa entre usuarios no funciona, optar por una versión más simple (por ejemplo, que los datos se intercambien de forma local o simulada) para que el juego o la aplicación siga siendo funcional.
-
-### 3.5 Riesgo 5 - Que se repita otro apagón durante una sesión crítica de programación
-
-**3.5.1 Reducción:** Trabajar en entornos con respaldo energético (como portátiles con autonomía suficiente) y realizar commits frecuentes al repositorio remoto.
-
-**3.5.2 Supervisión:** Verificar regularmente que el trabajo se sincroniza correctamente con GitHub y que ningún miembro depende exclusivamente de un entorno local.
-
-**3.5.3 Gestión:** En caso de pérdida de progreso, restaurar versiones anteriores del código desde Git y reorganizar el sprint para priorizar la recuperación del trabajo afectado.
-
 ### 3.10 Riesgo 10 - Planificar sprints con tamaños de tareas poco realistas
 
 **3.10.1 Reducción:** Realizar una estimación colaborativa de tiempos y basarse en la velocidad observada de sprints anteriores usando nuestra sección de "Calendario".
+
+### 3.3 Riesgo 3 - Falta de tiempo para poder desarrollar el software necesario en el cuatrimestre
+
+**3.3.1 Reducción:** Elaborar una planificación realista desde el inicio, priorizando las funcionalidades esenciales y definiendo un calendario con márgenes para imprevistos. Dividir el trabajo en tareas pequeñas y alcanzables.
+
+**3.3.2 Supervisión:** Revisar semanalmente el progreso del proyecto durante las reuniones de equipo y comparar el avance real con la planificación inicial.
+
+**3.3.3 Gestión:** Si se detecta retraso significativo, reducir el alcance del proyecto eliminando funcionalidades secundarias o simplificando características sin comprometer la funcionalidad principal.
 
 **3.10.2 Supervisión:** Revisar al final de cada sprint el cumplimiento de tareas y ajustar el tamaño de los siguientes en función del rendimiento real.
 
 **3.10.3 Gestión:** Si se detecta una desviación considerable, reestructurar el backlog priorizando funcionalidades "Must" y aplazando tareas "Should" o "Won't".
 
-### 3.13 Riesgo 13 - Requisitos (o criterios de aceptación) mal definidos
+### 3.6 Riesgo 6 - Mala estimación del tiempo necesario o el tamaño de desarrollo de una historia de usuario
 
-**3.13.1 Reducción:** Asegurar una definición clara y consensuada de los requisitos dentro del equipo, revisándolos conjuntamente antes de iniciar cada sprint. Documentar las funcionalidades acordadas en la wiki y validar su coherencia con los objetivos generales del proyecto.
+**3.6.1 Reducción:** Usar técnicas de estimación en grupo (como *Planning Poker* o comparación con tareas anteriores) y basarse en datos de sprints previos para mejorar la precisión.
 
-**3.13.2 Supervisión:** Revisar la coherencia de los criterios de aceptación en cada iteración y comprobar que los entregables cumplen con ellos.
+**3.6.2 Supervisión:** Evaluar al final de cada sprint si las estimaciones fueron realistas y ajustar la metodología en función de los resultados obtenidos.
 
-**3.13.3 Gestión:** Si se detectan ambigüedades en mitad del desarrollo, redefinir los requisitos afectados y comunicar los cambios a todo el equipo antes del siguiente sprint.
+**3.6.3 Gestión:** Si se repiten desviaciones grandes, reestructurar las historias de usuario dividiéndolas en tareas más pequeñas o ajustando la velocidad de trabajo del equipo.
+
+### 3.7 Riesgo 7 - Poca frecuencia de commits, que se traduce en una gran dificultad a la hora de hacer merges
+
+**3.7.1 Reducción:** Establecer la norma de realizar *commits* frecuentes y pequeños, y de subir cambios al repositorio remoto al final de cada sesión de trabajo.
+
+**3.7.2 Supervisión:** Revisar la actividad del repositorio semanalmente para comprobar que todos los miembros están realizando *commits* de manera constante.
+
+**3.7.3 Gestión:** Si algún miembro acumula demasiados cambios sin subirlos, realizar sesiones de integración asistida para resolver conflictos y reforzar la práctica de trabajo colaborativo.
+
+
 
 ## 4. Planificación temporal
 
