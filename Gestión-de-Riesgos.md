@@ -46,17 +46,17 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 **3.2.3 Gestión:** Si el sistema cooperativo no se logra implementar a tiempo, ofrecer una versión alternativa offline o de turnos locales que mantenga la jugabilidad esencial.
 
-### 3.10 Riesgo 10 - Planificar sprints con tamaños de tareas poco realistas
-
-**3.10.1 Reducción:** Realizar una estimación colaborativa de tiempos y basarse en la velocidad observada de sprints anteriores usando nuestra sección de "Calendario".
-
 ### 3.3 Riesgo 3 - Falta de tiempo para poder desarrollar el software necesario en el cuatrimestre
 
 **3.3.1 Reducción:** Elaborar una planificación realista desde el inicio, priorizando las funcionalidades esenciales y definiendo un calendario con márgenes para imprevistos. Dividir el trabajo en tareas pequeñas y alcanzables.
 
 **3.3.2 Supervisión:** Revisar semanalmente el progreso del proyecto durante las reuniones de equipo y comparar el avance real con la planificación inicial.
 
-**3.3.3 Gestión:** Si se detecta retraso significativo, reducir el alcance del proyecto eliminando funcionalidades secundarias o simplificando características sin comprometer la funcionalidad principal.
+**3.3.3 Gestión:** Si se detecta retraso significativo, reducir el alcance del proyecto eliminando funcionalidades secundarias o simplificando características sin comprometer la funcionalidad principal, priorizando funciones clasificadas como _Must_
+
+### 3.10 Riesgo 10 - Planificar sprints con tamaños de tareas poco realistas
+
+**3.10.1 Reducción:** Realizar una estimación colaborativa de tiempos y basarse en la velocidad observada de sprints anteriores usando nuestra sección de "Calendario".
 
 **3.10.2 Supervisión:** Revisar al final de cada sprint el cumplimiento de tareas y ajustar el tamaño de los siguientes en función del rendimiento real.
 
