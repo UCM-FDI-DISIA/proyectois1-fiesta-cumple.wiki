@@ -12,7 +12,7 @@ Sprint Review:
 
 ***
 
-## Srint 2
+## Sprint 2
 Sprint goal:
 
 Sprint retrospective:
