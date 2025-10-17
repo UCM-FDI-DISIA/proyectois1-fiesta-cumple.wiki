@@ -13,7 +13,9 @@ Sprint Review:
 ***
 
 ## Sprint 2
+
 Sprint goal:
+
 Sprint review:
 - 
 Sprint retrospective:
