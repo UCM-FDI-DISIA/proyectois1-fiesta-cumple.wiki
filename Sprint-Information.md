@@ -15,9 +15,8 @@ Sprint Review:
 ## Sprint 2
 
 Sprint goal:
-
 Sprint review:
-- 
+
 Sprint retrospective:
 - Hemos subestimado el tiempo que teníamos y hemos asignado al sprint 2 más tareas de las que hemos podido hacer
 - Hemos usado poco github (tabla y calendario semanal)
@@ -38,3 +37,4 @@ Sprint review:
 
 Sprint retrospective:
 
+***
