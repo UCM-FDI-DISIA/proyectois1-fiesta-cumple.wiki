@@ -20,6 +20,7 @@ En esta página se reflejará la información referida a cada sprint en particul
 En este sprint hemos desarrollado la arquitectura básica de la página web, así como un sistema de inicio de sesión local para poder crear y guardar usuarios. También se ha empezado a implementar una forma de guardar datos adicionales de cada usuario como nombre, hábitos o foto. 
 
 **Sprint retrospective:**
+
 Cosas a mejorar:
 - Hemos subestimado el tiempo que teníamos y hemos asignado al sprint 2 más tareas de las que hemos podido hacer.
 - Hemos usado poco github y las facilidades que ofrece, sobre todo el kanban del sprint y el calendario.
@@ -56,18 +57,17 @@ La información del perfil contiene un área de foto, una zona para escribir a m
 Finalmente, hemos buscado un nombre para la web, diseñado un logo y cambiado la paleta de colores.
 
 **Sprint retrospective:**
-A diferencia del sprint anterior, en el que habíamos subestimado el tamaño de las tareas y el tiempo que nos iban a tomar, hemos conseguido organizarnos de una manera más realista que nos ha permitido realizar todas las tareas de una manera satisfactoria. Tuvimos una reunión el Martes 28 de octubre de 2025 donde nos pusimos al día del trabajo que hizo cada uno y pudimos cooperar de una manera bastante eficiente. No nos ha quedado ni una sola tarea por hacer, por tanto hemos aprovechado bien el tiempo y la organización realista con unas pocas historias de usuario que cumplir ha sido efectiva.
+A diferencia del sprint anterior, en el que habíamos subestimado el tamaño de las tareas y el tiempo que nos iban a tomar, hemos conseguido organizarnos de una manera más realista que nos ha permitido realizar todas las tareas de una manera satisfactoria. Tuvimos una reunión el Martes 28 de octubre de 2025 donde nos pusimos al día del trabajo que había hecho cada uno y pudimos cooperar de una manera bastante eficiente. No nos ha quedado ni una sola tarea por hacer, por tanto hemos aprovechado bien el tiempo y la organización realista con unas pocas historias de usuario que cumplir ha sido efectiva.
 
 Cosas a mejorar:
 - Falta de comunicación a la hora de repartirse las tareas.
 - Ausencia de pruebas unitaria y control de calidad.
 - Poca modularidad, archivos muy extensos.
-- Pocos daily-meetings durante los sprints.
+- Pocos daily-meetings durante los sprints, que se traduce en falta de coordinación dentro del equipo.
 
 Como mejorarlas:
 - Para mayor comunicación, hemos decidido realizar más reuniones diarias para revisar lo que ha realizado cada uno hasta el momento. Además de una reunión semanal más extensa para realizar avances más complejos en grupo, y con la opinión y aportación de todos en las decisiones más importantes.
 - Dedicarle parte del actual sprint a las pruebas unitarias y al control de calidad.
 - Utilizar nuevos scripts para las nuevas funciones del proyecto.
 
-Además, hemos identificado que nuestra gestión de riesgos necesitaba algunos cambios, para ser más fiel a la situación real. El riesgo 7 y el 14 hemos decidido intercambiarlos dado que tanto la frecuencia de los commits no está siendo un factor el cual nos esté afectando tanto como pensábamos, mientras que el examen de Cálculo Diferencial nos quitó un tiempo bastante significativo.
-***
+Además, hemos identificado que nuestra gestión de riesgos necesitaba algunos cambios, para ser más fiel a la situación real. Hemos decidido intercambiar el riesgo 7 y el 14 dado que la frecuencia de commits no está siendo un problema como pensamos, y en cambio el examen de Cálculo Diferencial si que nos quitó un tiempo bastante significativo influyendo en el trabajo durante el sprint. Por ello elaboraremos un análisis de este último más extenso en vista a futuros exámenes de otras asignaturas.
