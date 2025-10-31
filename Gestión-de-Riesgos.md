@@ -8,14 +8,14 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 4. Incapacidad para poder comunicar dos usuarios entre ellos a través de un servidor
 5. Que se repita otro apagón durante una sesión crítica de programación
 6. Mala estimación del tiempo necesario o el tamaño de desarrollo de una historia de usuario
-7. Poca frecuencia de commits, que se traduce en una gran dificultad a la hora de hacer merges
+7. Todo el equipo tenga menos tiempo por motivo de exámenes o entregas
 8. Que la visión del proyecto sufra muchos cambios
 9. Que nuestro scrum master (el profesor) sufra una baja laboral
 10. Que un miembro del equipo deje la carrera
 11. Planificar sprints con tamaños de tareas poco realistas
 12. Desarrollo de funcionalidades incorrecto
 13. Ausencia de uno o varios miembros del equipo por enfermedad
-14. Todo el equipo tenga menos tiempo por motivo de exámenes o entregas
+14. Poca frecuencia de commits, que se traduce en una gran dificultad a la hora de hacer merges
 15. Alta dependencia de IAs generativas
 16. Errores de compatibilidad entre el código de cada miembro del equipo
 17. Requisitos (o criterios de aceptación) mal definidos
