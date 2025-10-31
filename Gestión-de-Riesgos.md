@@ -8,7 +8,7 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 4. Incapacidad para poder comunicar dos usuarios entre ellos a través de un servidor
 5. Que se repita otro apagón durante una sesión crítica de programación
 6. Mala estimación del tiempo necesario o el tamaño de desarrollo de una historia de usuario
-7. Todo el equipo tenga menos tiempo por motivo de exámenes o entregas
+7. Que todo el equipo tenga menos tiempo por motivo de exámenes o entregas
 8. Que la visión del proyecto sufra muchos cambios
 9. Que nuestro scrum master (el profesor) sufra una baja laboral
 10. Que un miembro del equipo deje la carrera
@@ -62,17 +62,16 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 **3.6.3 Gestión:** Si se detecta una desviación considerable, reestructurar el backlog priorizando funcionalidades "Must" y aplazando tareas "Should" o "Won't".
 
-### 3.7 Riesgo 7 - Poca frecuencia de commits, que se traduce en una gran dificultad a la hora de hacer merges
+### 3.7 Riesgo 7 - Que todo el equipo tenga menos tiempo por motivo de exámenes o entregas
 
-**3.7.1 Reducción:** Establecer la norma de realizar *commits* frecuentes y pequeños, y de subir cambios al repositorio remoto al final de cada sesión de trabajo.
+**3.7.1 Reducción:** Planificar los sprints teniendo en cuenta los distintos exámenes y otros factores que pueden tener mucha influencia en el tiempo que todos los miembros del grupo invierten en el proyecto.
 
-**3.7.2 Supervisión:** Revisar la actividad del repositorio semanalmente para comprobar que todos los miembros están realizando *commits* de manera constante.
+**3.7.2 Supervisión:** Revisar que la mayoría de las tareas propuestas dentro de un sprint se hayan podido terminar.
 
-**3.7.3 Gestión:** Si algún miembro acumula demasiados cambios sin subirlos, realizar sesiones de integración asistida para resolver conflictos y reforzar la práctica de trabajo colaborativo.
-
-
+**3.7.3 Gestión:** Si al finalizar un sprint muchas de las tareas han quedado inacabadas por falta de tiempo debido a exámenes, se establecerá para el siguiente sprint la cantidad proporcional de tareas hechas, basándonos en el tamaño adjudicado a las mismas.
 
 ## 4. Planificación temporal
 Para poder controlar y evitar los riesgos seleccionados, al inicio de los sprints revisaremos el estado de dichos riesgos para poder actuar en caso de que alguno esté sucediendo. Esto se hará a la vez que la retrospectiva y la planificación del sprint, cada dos viernes después de clase.
 
 ## 5. Resumen
+Hemos identificado algunos de los muchos riesgos que pueden aparecer en nuestro proyecto, y los hemos dividido según probabilidad de que sucedan y gravedad de sus consecuencias. A partir de ello y utilizando la regla de Pareto, hemos desarrollado un plan de reducción, supervisión y gestión para los riesgos más significativos, con el fin de poder evitar y reaccionar ante la aparición de alguno de ellos de una forma mucho más eficiente.
