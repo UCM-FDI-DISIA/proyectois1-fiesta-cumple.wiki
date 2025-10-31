@@ -46,6 +46,14 @@ Además, de los riesgos tratados en la gestión de riesgos, hemos detectado que 
 - Tener un esquema de la interfaz sencillo e intuitivo
 
 **Sprint review:**
+En este sprint hemos hecho una nueva página con el fin de sustituir a la anterior, y así poder tener un chat online y la posibilidad de almacenar los usuarios en línea, usando FireBase. Asimismo, hemos implementado un nuevo sistema mediante el cual se pide al usuario iniciar sesión o registrarse, para así poder ver la página con todos los botones. Hablando de los botones, estos han sido implementados de forma que abren diversas ventanas, como la Lista de Usuarios, el Chat, y el botón de perfil.
+
+Centrándonos en la Lista de Usuarios, se trata de una ventana que muestra todos los id de los usuarios existentes, al lado de cada nombre hemos configurado un botón para copiar el id sin complicaciones.
+En la ventana de Chat, la cuál ha sido el principal objetivo en este sprint, la hemos desarrollado mediante FireBase, donde almacenamos los usuarios, los chats y los mensajes. En ella hemos implementado un sistema mediante el cuál un usuario puede añadirte y enviarte un mensaje, haciendo que aparezca el primero en la lista de mensajes.
+Por su parte, el botón de perfil permite abrir un mini menú con dos opciones, cerrar sesión y ver perfil; este último botón abre otra ventana flotante con dos menús, ver perfil para revisar todos tus datos, y editar perfil, dónde el usuario podrá editar toda la información que ha puesto en su perfil.
+La información del perfil contiene un área de foto, una zona para escribir a mano intereses y demás, así mismo el usuario puede introducir su edad y rellenar una lista de opciones (deportista, lector, gamer...).
+
+Finalmente, hemos buscado un nombre para la web, diseñado un logo y cambiado la paleta de colores.
 
 **Sprint retrospective:**
 A diferencia del sprint anterior, en el que habíamos subestimado el tamaño de las tareas y el tiempo que nos iban a tomar, hemos conseguido organizarnos de una manera más realista que nos ha permitido realizar todas las tareas de una manera satisfactoria. Tuvimos una reunión el Martes 28 de octubre de 2025 donde nos pusimos al día del trabajo que hizo cada uno y pudimos cooperar de una manera bastante eficiente. No nos ha quedado ni una sola tarea por hacer, por tanto hemos aprovechado bien el tiempo y la organización realista con unas pocas historias de usuario que cumplir ha sido efectiva.
