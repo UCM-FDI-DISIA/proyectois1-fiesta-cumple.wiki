@@ -57,4 +57,17 @@ Finalmente, hemos buscado un nombre para la web, diseñado un logo y cambiado la
 
 **Sprint retrospective:**
 A diferencia del sprint anterior, en el que habíamos subestimado el tamaño de las tareas y el tiempo que nos iban a tomar, hemos conseguido organizarnos de una manera más realista que nos ha permitido realizar todas las tareas de una manera satisfactoria. Tuvimos una reunión el Martes 28 de octubre de 2025 donde nos pusimos al día del trabajo que hizo cada uno y pudimos cooperar de una manera bastante eficiente. No nos ha quedado ni una sola tarea por hacer, por tanto hemos aprovechado bien el tiempo y la organización realista con unas pocas historias de usuario que cumplir ha sido efectiva.
+
+Cosas a mejorar:
+- Falta de comunicación a la hora de repartirse las tareas.
+- Ausencia de pruebas unitaria y control de calidad.
+- Poca modularidad, archivos muy extensos.
+- Pocos daily-meetings durante los sprints.
+
+Como mejorarlas:
+- Para mayor comunicación, hemos decidido realizar más reuniones diarias para revisar lo que ha realizado cada uno hasta el momento. Además de una reunión semanal más extensa para realizar avances más complejos en grupo, y con la opinión y aportación de todos en las decisiones más importantes.
+- Dedicarle parte del actual sprint a las pruebas unitarias y al control de calidad.
+- Utilizar nuevos scripts para las nuevas funciones del proyecto.
+
+Además, hemos identificado que nuestra gestión de riesgos necesitaba algunos cambios, para ser más fiel a la situación real. El riesgo 7 y el 14 hemos decidido intercambiarlos dado que tanto la frecuencia de los commits no está siendo un factor el cual nos esté afectando tanto como pensábamos, mientras que el examen de Cálculo Diferencial nos quitó un tiempo bastante significativo.
 ***
