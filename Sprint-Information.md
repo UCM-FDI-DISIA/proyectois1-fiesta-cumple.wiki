@@ -71,3 +71,14 @@ Como mejorarlas:
 - Utilizar nuevos scripts para las nuevas funciones del proyecto.
 
 Además, hemos identificado que nuestra gestión de riesgos necesitaba algunos cambios, para ser más fiel a la situación real. Hemos decidido intercambiar el riesgo 7 y el 14 dado que la frecuencia de commits no está siendo un problema como pensamos, y en cambio el examen de Cálculo Diferencial si que nos quitó un tiempo bastante significativo influyendo en el trabajo durante el sprint. Por ello elaboraremos un análisis de este último más extenso en vista a futuros exámenes de otras asignaturas.
+
+
+***
+
+## Sprint 4
+**Sprint goal:** 
+- Implementar el juego de dos verdes y una mentira
+- Implementar el juego de cuatro en raya
+- Poder jugar a los juegos entre dos usuarios en línea 
+- Crear un dominio para que la página web pueda ser accesible por todo el mundo como parte del control de calidad.
+- Arreglar la parte de las imágenes de los usuarios 
