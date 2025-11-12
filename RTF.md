@@ -15,4 +15,4 @@ Sería recomendable distinguir entre las fases de reducción, supervisión y ges
 
 También sería conveniente incluir una introducción, una planificación temporal de seguimiento y un resumen final, para darle una estructura más completa y alineada con una gestión de riesgos formal.
 
-Como sugerencia adicional, se podría añadir una matriz de probabilidad–severidad que muestre gráficamente en qué casilla cae cada riesgo según su frecuencia y nivel de seriedad. Esto haría la gestión más clara, visual y profesional.
+Como sugerencia adicional, se podría añadir una tabla con ejes de probabilidad y severidad que muestre gráficamente en qué casilla cae cada riesgo según su frecuencia y nivel de seriedad. Esto haría la gestión más clara, visual y profesional.
