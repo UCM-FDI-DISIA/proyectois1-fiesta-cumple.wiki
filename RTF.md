@@ -7,7 +7,7 @@ Grupo LogBait:
 5. No tienen un apartado dedicado a la revisión de la gestión de riesgos.
 6. La revisión está bien.
 
-# Grupo Scrabble:
+### Grupo Scrabble:
 
 En general, la gestión de riesgos está bien planteada: destaca la clasificación por tipo de riesgo y el formato en tabla, que la hace muy visual y fácil de leer. Sin embargo, se echa en falta algo más de profundidad en el contenido.
 
