@@ -1,4 +1,4 @@
-Grupo LogBait:
+### Grupo LogBait
 - Planificación, retrospectiva y revisión: 
 1. No hay planificación del Sprint 3.
 2. No existen distintos tableros para cada sprint, solo uno con toda la planificación, favoreciendo la desorganización y errores en el orden de la realización de las tareas.
@@ -7,7 +7,7 @@ Grupo LogBait:
 5. No tienen un apartado dedicado a la revisión de la gestión de riesgos.
 6. La revisión está bien.
 
-### Grupo Scrabble:
+### Grupo Scrabble
 
 En general, la gestión de riesgos está bien planteada: destaca la clasificación por tipo de riesgo y el formato en tabla, que la hace muy visual y fácil de leer. Sin embargo, se echa en falta algo más de profundidad en el contenido.
 
