@@ -7,6 +7,12 @@
 5. No tienen un apartado dedicado a la revisión de la gestión de riesgos.
 6. La revisión está bien.
 
+
+Lo que nos han dicho:
+Solo hay planificación en el backlog no en la Wiki
+Falta sprint goal en el sprint 2
+Algunas historias demasiado grandes 
+
 ### Grupo Scrabble
 
 En general, la gestión de riesgos está bien planteada: destaca la clasificación por tipo de riesgo y el formato en tabla, que la hace muy visual y fácil de leer. Sin embargo, se echa en falta algo más de profundidad en el contenido.
