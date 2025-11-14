@@ -22,3 +22,11 @@ Sería recomendable distinguir entre las fases de reducción, supervisión y ges
 También sería conveniente incluir una introducción, una planificación temporal de seguimiento y un resumen final, para darle una estructura más completa y alineada con una gestión de riesgos formal.
 
 Como sugerencia adicional, se podría añadir una tabla con ejes de probabilidad y severidad que muestre gráficamente en qué casilla cae cada riesgo según su frecuencia y nivel de seriedad. Esto haría la gestión más clara, visual y profesional.
+
+Nos han comentado lo siguiente:
+> * El contenido podría estar más equilibrado, ya que solo se desarrolllan algunos de los riesgos identificados en la tabla inicial
+> * Sería recomendable incluir un plan de contigencia para los riesgos relevantes que no se desarrollan
+> * Sería útil clasificar los riesgo por tipo para ayudar a priorizarlos
+> * Algunas medidas de gestión son genéricas y podrían detallarse más
+> * Es necesario concretar mejor los planes de contingencia, especificando qué se aplicaría si el riesgo finalmente ocurre
+
