@@ -77,8 +77,24 @@ Además, hemos identificado que nuestra gestión de riesgos necesitaba algunos c
 
 ## Sprint 4
 **Sprint goal:** 
-- Implementar el juego de dos verdes y una mentira
+- Implementar el juego de dos verdades y una mentira
 - Implementar el juego de cuatro en raya
 - Poder jugar a los juegos entre dos usuarios en línea 
 - Crear un dominio para que la página web pueda ser accesible por todo el mundo como parte del control de calidad.
 - Arreglar la parte de las imágenes de los usuarios 
+
+**Sprint review**: En este sprint hemos terminado de pulir detalles visuales de la página de inicio, como los colores o la distribución de los botones para moverte por las distintas funciones más fácilmente. Además, hemos añadido la opción de jugar a distintos juegos dentro de los chats, por ahora se tratan del conecta 4 y 2 verdades y 1 mentira, para conocer más a la otra persona y entretenerte. Para seguir, hemos implementado la opción de añadir imágenes como foto de perfil para los usuarios y que así se conozcan. A continuación, conseguimos crear un dominio web para el acceso de cualquier persona a la página web.
+
+Finalmente, hemos corregido algunos errores generados en el anterior sprint que no habían sido descubiertos, además de los que hemos encontrado en las nuevas implementaciones.
+
+**Sprint retrospective**: Durante este sprint hemos logrado cumplir nuestros objetivos, sin embargo, y como teníamos previsto en la gestión de riesgos, los exámenes de otras asignaturas han dificultado, sobre todo, la posibilidad de trabajar todos juntos al mismo tiempo, o hacer los daily meetings que solemos hacer en la cafetería para hablar de qué ha hecho cada uno hasta ahora. Este inconveniente ha generado mucha falta de comunicación, que por suerte no ha causado muchos problemas, pero influía en la fluidez del trabajo.
+
+Cosas a mejorar:
+
+Falta de comunicación a la hora de repartirse las tareas.
+Pocos daily-meetings durante los sprints, que se traduce en falta de coordinación dentro del equipo.
+Intervalos de poco trabajo durante fechas de exámenes.
+
+Como mejorarlas:
+
+Dado que no podemos cambiar las fechas de exámenes a nuestro gusto, la única solución posible es realizar reuniones telemáticas durante las fechas más densas de trabajo. Esto podrá solucionar el problema principal que hemos encontrado durante este sprint. Además, de usar las horas libres entre clases para hacer reuniones muy breves, que a pesar de su corta duración ayudan a la hora de ponerse de acuerdo en ciertas decisiones y tareas.
