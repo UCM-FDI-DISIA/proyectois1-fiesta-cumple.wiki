@@ -1,8 +1,9 @@
-### Grupo LogBait
+# Grupo LogBait
 
 **Revisor:** Veneris
 
 **Revisado:** Gestión de riesgos grupo *Logbait*
+
 - No se aplica la regla de Pareto y se desarrollan medidas para todos los riesgos en vez de solo para los más graves y probables.
 - No se establece un plan de supervisión para ninguno de los riesgos identificados
 - Los planes de mitigación se pueden incluir como estrategias de prevención
@@ -12,19 +13,20 @@
 **Revisor:** Logbait
 
 **Revisado:** Planificación, revisión y retrospectiva
+
 - Solo hay planificación en el backlog no en la Wiki
 - Falta sprint goal en el sprint 2
-- Algunas historias demasiado grandes 
+- Algunas historias son demasiado grandes 
 
-### Grupo Scrabble
+# Grupo Scrabble
 
-En general, la gestión de riesgos está bien planteada: destaca la clasificación por tipo de riesgo y el formato en tabla, que la hace muy visual y fácil de leer. Sin embargo, se echa en falta algo más de profundidad en el contenido.
+**Revisor:** Veneris
 
-Sería recomendable distinguir entre las fases de reducción, supervisión y gestión, en lugar de agruparlo todo bajo “mitigación”, para reflejar mejor cómo se abordará cada riesgo a lo largo del proyecto. Por ejemplo, el riesgo número 8, que trata sobre la descoordinación entre los miembros del equipo, incluye en la sección de “mitigación” una breve explicación sobre cómo se puede intentar reducir el problema, pero no detalla cómo se va a supervisar ni cómo se actuará en caso de que dicha descoordinación ocurra, algo que además es bastante frecuente en proyectos grupales.
+**Revisado:** Planificación, retrospectiva y revisión de *Scrable*
 
-También sería conveniente incluir una introducción, una planificación temporal de seguimiento y un resumen final, para darle una estructura más completa y alineada con una gestión de riesgos formal.
-
-Como sugerencia adicional, se podría añadir una tabla con ejes de probabilidad y severidad que muestre gráficamente en qué casilla cae cada riesgo según su frecuencia y nivel de seriedad. Esto haría la gestión más clara, visual y profesional.
+- Falta sprint goal de este sprint
+- No se especifica ningún tipo de revisión de la gestión de riesgos. Si los riesgos especificados siguen estando correctos se debería ver reflejado en la retrospectiva, igual que si hace falta cambiar algo. 
+- En la retrospectiva entrar más a fondo en la parte de que se ha hecho mal
 
 Nos han comentado lo siguiente:
 > * El contenido podría estar más equilibrado, ya que solo se desarrolllan algunos de los riesgos identificados en la tabla inicial
@@ -33,7 +35,7 @@ Nos han comentado lo siguiente:
 > * Algunas medidas de gestión son genéricas y podrían detallarse más
 > * Es necesario concretar mejor los planes de contingencia, especificando qué se aplicaría si el riesgo finalmente ocurre
 
-### Grupo Feudalia
+# Grupo Feudalia
 
 **Revisor:** Veneris
 
