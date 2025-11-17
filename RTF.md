@@ -30,3 +30,13 @@ Nos han comentado lo siguiente:
 > * Algunas medidas de gestión son genéricas y podrían detallarse más
 > * Es necesario concretar mejor los planes de contingencia, especificando qué se aplicaría si el riesgo finalmente ocurre
 
+
+
+COSAS QUE HACER
+rtf logbait nueva
+revisar rtf scrabel nueva
+rtf feudalia
+revision
+retrospectiva
+planificación tareas
+
