@@ -43,62 +43,71 @@ revision
 retrospectiva
 planificación tareas
 
-Grupo Feudalia
+### Grupo Feudalia
 
-Las Lo evaluamos según : 
+Las historias de usuario se evaluan según los criterios que la Wikipedia indica que han de seguir, se evaluan según : 
 - E: Erróneo
 - I: Incompleto
 - P: Perfecto
 
-Sprint 1 finalizadas (Prototipo inicial básico)
-| ID  | Independencia una de otras | Claridad | Relevancia para los clientes   | Verificables |
-|-----|--------|----------|---------|--------------------------|-----------|
-| "Como jugador experimentado, quiero un control preciso del personaje para explorar el mapa, alcanzar recursos y evaluar zonas de combate" |  | I | P | I | 
-| "Como jugadora con experiencia en estrategia, quiero que mi personaje se ubique correctamente en la pantalla desde el primer momento| | P | P | P | 
-| "Como jugadora casula, quiero poder entrar al juego mediante un menú intuitivo y simple para poder jugar una partida | P | I | I | E | 
-| "Como jugador, quiero recibir un estímulo visual  al moverme por el entorno" | | I | I | E | 
+## Sprint 1 finalizadas (Prototipo inicial básico)
 
-Sprint 1
-| "Como desarrollador, quiero que quede organizado un repositorio de trabajo compartido para que podamos colaborar dentro del equipo" //NO ES HISTORIA DE USUARIO |  | P | E | P |  
-| "Como equipo, queremos establecer los objetivos a cumplir en el siguiente sprint, con prioridades, para poder ejecutarlos de manera más óptima" //NO ES HISTORIA DE USUARIO |  | E | E | I | 
-| "Como futuro jugador, quiero una descrición general del juego para saber de que tratará" //NO ES HISTORIA DE USUARIO | | P | P | P | 
-| "Como desarrollador del proyecto, quiero tener una idea clara del propósito, los límites y el alcance de las mecánicas de Feudalia para poder gestionar cómo implementarlas" //NO ES HISTORIA DE USUARIO |  | I | E | E |  
-| "Como diseñador, quiero contar con un boceto o idea visual del juego, para poder orientar mi trabajo a ello" // NO ES HISTORIA DE USUARIO | | I | E | P |  
-| "Como miembro del equipo, quiero que se estableza cómo se va a desarrollar el juego (lenguajes, motor, etc) para trabajar alineados y organizar acorde a ello" |  | I | E |  P |  
+| ID | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
+|----|----------------------------|----------|------------------------------|--------------|
+| Como jugador experimentado, quiero un control preciso del personaje para explorar el mapa, alcanzar recursos y evaluar zonas de combate |  | I | P | I |
+| Como jugadora con experiencia en estrategia, quiero que mi personaje se ubique correctamente en la pantalla desde el primer momento |  | P | P | P |
+| Como jugadora casual, quiero poder entrar al juego mediante un menú intuitivo y simple para poder jugar una partida | P | I | I | E |
+| Como jugador, quiero recibir un estímulo visual al moverme por el entorno |  | I | I | E |
 
-Usuario Persona 1 (Usuario Intensivo)
-| "Como jugador competitivo, quiero ver en todo momento mis recursos para optimizar mi economía y planificar rutas estratégicas de recolección" | Usuario | I | P | P |  
-| "Como jugador experimentado, quiero un control preciso del personaje para explorar, alcanzar recursos y evaluar zonas de combate" // REPETIDO |  | I | P | I | 
-| "Como jugador competitivo, quiero mejorar y hacer más eficientes las acciones que realizo para fortalecer mi ejército, edificios y recolección" |  | I | I | E | 
-| "Como jugadora con experiencia en estrategia, quiero que mi personaje se ubique correctamente al inicio para evaluar mis opciones estratégicas desde el primer momento" //REPETIDA xd |  | E | P | P | 
-| "Como jugadora estratégica, quiero que el mapa refleje claramente las áreas de combate y recursos, de modo que pueda distinguir visualmente cada zona para así tomar decisiones rápidas y seguras con facilidad. | Usuario | I| P | P |  
-| "Como jugadora intensiva, quiero recibir un feedback visual inmediato al recolectar recursos o interactuar con zonas del mapa para confirmar que mis acciones se registran correctamente" | Usuario | I | P | P | 
-| "Como jugador, quiero asignar aldeanos a tareas de recolección, para automatizar la obtención de recursos con animaciones visibles"  | Usuario | P | I | P |
+## Sprint 1
 
- 
-| "Como jugadora casual, quiero poder ver la cantidad que tengo de cada recurso para saber a qué funcionalidades del juego puedo acceder" | Usuario | P | P | P | 
-| "Como jugadora casual, quiero poder entrar al juego mediante un sistema de login para poder jugar una partida." | P | P | P | P | 
-| "Como jugadora casual, quiero poder declarar combate a mis enemigos para aumentar mi territorio y ganar la partida" | I | P | P | P |  
-| "Como jugador, quiero poder acceder al juego mediante un menú inicial, que me permita jugar" | P | P | P | P | 
-| "Como jugador casual, quiero obtener el territorio del enemigo al que he derrotado en combate, para expandir el mío y acercarme a la victoria" | I | I | I | P | 
-| "Como jugador casual, quiero poder ganar una partida al conquistar los territorios del enemigo para poder salir de esta y empezar otra" | I | E | P| I | 
-| "Como jugador, quiero poder acceder a un menú de construcción para ser capaz de ordenar la construcción de edificios" | P | I | I | P | 
-| "Como jugador, quiero enviar una orden para expandir mi territorio tomando tierras adyacentes, para aumentar mis recursos y tropas junto con mi dominio" | E | I | I | P |
-| "Como jugador, quiero enviar mensajes a otros jugadores conectados para planear alianzas estratégicas o hacer trueques" | P | P | I | P | 
+| ID | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
+|----|----------------------------|----------|------------------------------|--------------|
+| Como desarrollador, quiero que quede organizado un repositorio de trabajo compartido para poder colaborar dentro del equipo (NO ES HISTORIA DE USUARIO) |  | P | E | P |
+| Como equipo, queremos establecer los objetivos a cumplir en el siguiente sprint (NO ES HISTORIA DE USUARIO) |  | E | E | I |
+| Como futuro jugador, quiero una descripción general del juego para saber de qué tratará (NO ES HISTORIA DE USUARIO) |  | P | P | P |
+| Como desarrollador del proyecto, quiero tener una idea clara del propósito y alcance de las mecánicas (NO ES HISTORIA DE USUARIO) |  | I | E | E |
+| Como diseñador, quiero contar con un boceto visual del juego (NO ES HISTORIA DE USUARIO) |  | I | E | P |
+| Como miembro del equipo, quiero que se establezca cómo se va a desarrollar el juego (NO ES HISTORIA DE USUARIO) |  | I | E | P |
 
+## Usuario Persona 1 (Usuario Intensivo)
 
-| "Como jugadora interesada en juegos de expansión de imperios, quiero ver claramente cómo mi imperio crece, para sentir que avanzo y personalizo mi espacio" // NO ES HISTORIA DE USUARIO | E | E | I | E | 
-| "Como jugadora que valora la facilidad de uso, quiero una interfaz sencilla e intuitiva, para concentrarme en las decisiones estratégicas sin perderme en los menús" //NO ES HISTORIA DE USUARIO | I | E | P | I | 
-| "Como jugador, quiero poder construir edificios como el de leñadores o el de mineros, para asignar trabajadores que recolecten recursos automáticamente"  | P | E | E | I | 
-| "Como jugador, quiero que el progreso se transmita a través de mecánicas, para no depender de largos textos para comprender las acciones" //NO ES HISTORIA DE USUARIO | E | E | E | E | 
-| "Como jugador, quiero poder construir una casa para aumentar mi población." | P | I | P | P |
-| "Como jugadora, quiero construir un cuartel y poder reclutar soldados desde él, para aumentar mi ejército utilizando los recursos y la población que tengo disponibles" | I | I | P | P | 
+| ID | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
+|----|----------------------------|----------|------------------------------|--------------|
+| Como jugador competitivo, quiero ver en todo momento mis recursos para optimizar mi economía y planificar rutas estratégicas | Usuario | I | P | P |
+| Como jugador experimentado, quiero un control preciso del personaje para explorar, alcanzar recursos y evaluar zonas de combate (REPETIDA) |  | I | P | I |
+| Como jugador competitivo, quiero mejorar y hacer más eficientes mis acciones para fortalecer ejército, edificios y recolección |  | I | I | E |
+| Como jugadora con experiencia en estrategia, quiero que mi personaje se ubique correctamente al inicio (REPETIDA) |  | E | P | P |
+| Como jugadora estratégica, quiero que el mapa refleje claramente áreas de combate y recursos | Usuario | I | P | P |
+| Como jugadora intensiva, quiero recibir feedback visual inmediato al recolectar recursos o interactuar con el mapa | Usuario | I | P | P |
+| Como jugador, quiero asignar aldeanos a tareas de recolección para automatizar la obtención de recursos | Usuario | P | I | P |
 
+## Usuario Persona 2 (Casual)
 
+| ID | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
+|----|----------------------------|----------|------------------------------|--------------|
+| Como jugadora casual, quiero ver la cantidad de cada recurso para saber qué funcionalidades puedo usar | Usuario | P | P | P |
+| Como jugadora casual, quiero poder entrar al juego mediante un sistema de login | P | P | P | P |
+| Como jugadora casual, quiero poder declarar combate a mis enemigos | I | P | P | P |
+| Como jugador, quiero poder acceder al juego mediante un menú inicial que me permita jugar | P | P | P | P |
+| Como jugador casual, quiero obtener el territorio del enemigo derrotado | I | I | I | P |
+| Como jugador casual, quiero poder ganar una partida al conquistar territorios enemigos | I | E | P | I |
+| Como jugador, quiero poder acceder a un menú de construcción | P | I | I | P |
+| Como jugador, quiero enviar una orden para expandir mi territorio | E | I | I | P |
+| Como jugador, quiero enviar mensajes a otros jugadores para planear alianzas o trueques | P | P | I | P |
 
+## Otras historias y elementos
 
-| "Como jugador sin experiencia previa, quiero un breve tutorial interactivo al inicio del juego, para aprender las mecánicas básicas y poder empezar a jugar con confianza" | P | P | P | P | 
-| "Como jugador social, quiero tener la opción de partidas multijugador rápidas, para jugar con amigos sin necesidad de largas sesiones" | I | P | P | P | 
-| "Como jugador, quiero poder recolectar recursos yo mismo interactuando directamente con los nodos (árboles, piedras), para obtener materiales rápidamente sin depender de los edificios o trabajadores" | I | I | P | P | 
-| "Como jugador, quiero acceder a un menú donde pueda ver a mis soldados reclutados, para conocer el estado de mi ejército y planificar mis decisiones" | P | I | P | P| 
+| ID | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
+|----|----------------------------|----------|------------------------------|--------------|
+| Como jugadora interesada en expansión de imperios, quiero ver claramente cómo crece mi imperio (NO ES HISTORIA DE USUARIO) | E | E | I | E |
+| Como jugadora que valora facilidad de uso, quiero una interfaz sencilla e intuitiva (NO ES HISTORIA DE USUARIO) | I | E | P | I |
+| Como jugador, quiero poder construir edificios como leñadores o mineros | P | E | E | I |
+| Como jugador, quiero que el progreso se transmita mediante mecánicas (NO ES HISTORIA DE USUARIO) | E | E | E | E |
+| Como jugador, quiero poder construir una casa para aumentar mi población | P | I | P | P |
+| Como jugadora, quiero construir un cuartel y reclutar soldados | I | I | P | P |
+| Como jugador sin experiencia, quiero un tutorial interactivo inicial | P | P | P | P |
+| Como jugador social, quiero tener partidas multijugador rápidas | I | P | P | P |
+| Como jugador, quiero recolectar recursos manualmente interactuando con los nodos | I | I | P | P |
+| Como jugador, quiero acceder a un menú donde pueda ver a mis soldados reclutados | P | I | P | P |
 
