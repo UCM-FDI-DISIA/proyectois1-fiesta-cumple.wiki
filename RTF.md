@@ -1,6 +1,7 @@
 ### Grupo LogBait
 
 **Revisor:** Veneris
+
 **Revisado:** Gestión de riesgos grupo *Logbait*
 - No se aplica la regla de Pareto y se desarrollan medidas para todos los riesgos en vez de solo para los más graves y probables.
 - No se establece un plan de supervisión para ninguno de los riesgos identificados
@@ -9,6 +10,7 @@
 - La gravedad y probabilidad de los riesgos debería revisarse en base a la experiencia adquirida en los distintos sprints
 
 **Revisor:** Logbait
+
 **Revisado:** Planificación, revisión y retrospectiva
 - Solo hay planificación en el backlog no en la Wiki
 - Falta sprint goal en el sprint 2
