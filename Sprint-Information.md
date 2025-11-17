@@ -98,3 +98,12 @@ Intervalos de poco trabajo durante fechas de exámenes.
 Como mejorarlas:
 
 Dado que no podemos cambiar las fechas de exámenes a nuestro gusto, la única solución posible es realizar reuniones telemáticas durante las fechas más densas de trabajo. Esto podrá solucionar el problema principal que hemos encontrado durante este sprint. Además, de usar las horas libres entre clases para hacer reuniones muy breves, que a pesar de su corta duración ayudan a la hora de ponerse de acuerdo en ciertas decisiones y tareas.
+
+***
+
+## Sprint 5
+**Sprint goal:** 
+- Cambiar la parte de la lista de usuarios para que se asemeje más a una app de citas 
+- Implementar un sistema de puntos en los juegos
+- Implementar el juego de dos verdades y una mentira 
+- Definir gustos amorosos y filtrar la búsqueda de usuario según dicho criterio
