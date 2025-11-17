@@ -54,10 +54,10 @@ Las historias de usuario se evaluan según los criterios que la Wikipedia indica
 
 | ID | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
 |----|----------------------------|----------|------------------------------|--------------|
-| Como jugador experimentado, quiero un control preciso del personaje para explorar el mapa, alcanzar recursos y evaluar zonas de combate |  | I | P | I |
-| Como jugadora con experiencia en estrategia, quiero que mi personaje se ubique correctamente en la pantalla desde el primer momento |  | P | P | P |
+| Como jugador experimentado, quiero un control preciso del personaje para explorar el mapa, alcanzar recursos y evaluar zonas de combate | P | I | P | I |
+| Como jugadora con experiencia en estrategia, quiero que mi personaje se ubique correctamente en la pantalla desde el primer momento | P | P | P | P |
 | Como jugadora casual, quiero poder entrar al juego mediante un menú intuitivo y simple para poder jugar una partida | P | I | I | E |
-| Como jugador, quiero recibir un estímulo visual al moverme por el entorno |  | I | I | E |
+| Como jugador, quiero recibir un estímulo visual al moverme por el entorno | I | I | I | E |
 
 ## Sprint 1
 
