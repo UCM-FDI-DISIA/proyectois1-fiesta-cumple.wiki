@@ -97,7 +97,7 @@ Para ello, hemos evaluado cada historia de usuario en una tabla:
 | Como jugadora intensiva, quiero recibir feedback visual inmediato al recolectar recursos o interactuar con el mapa | I | I | P | P |
 | Como jugador, quiero asignar aldeanos a tareas de recolección para automatizar la obtención de recursos | I | P | I | P |
 
-## Usuario Persona 2 (Casual)
+## Usuario Persona 2 (Usuario Casual)
 
 | Historia de usuario | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
 |----|:----------------------------:|:----------:|:------------------------------:|:--------------:|
