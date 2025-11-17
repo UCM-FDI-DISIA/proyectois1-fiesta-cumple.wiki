@@ -63,30 +63,30 @@ Las historias de usuario se evaluan según los criterios que la Wikipedia indica
 
 | ID | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
 |----|----------------------------|----------|------------------------------|--------------|
-| Como desarrollador, quiero que quede organizado un repositorio de trabajo compartido para poder colaborar dentro del equipo (NO ES HISTORIA DE USUARIO) |  | P | E | P |
-| Como equipo, queremos establecer los objetivos a cumplir en el siguiente sprint (NO ES HISTORIA DE USUARIO) |  | E | E | I |
-| Como futuro jugador, quiero una descripción general del juego para saber de qué tratará (NO ES HISTORIA DE USUARIO) |  | P | P | P |
-| Como desarrollador del proyecto, quiero tener una idea clara del propósito y alcance de las mecánicas (NO ES HISTORIA DE USUARIO) |  | I | E | E |
-| Como diseñador, quiero contar con un boceto visual del juego (NO ES HISTORIA DE USUARIO) |  | I | E | P |
-| Como miembro del equipo, quiero que se establezca cómo se va a desarrollar el juego (NO ES HISTORIA DE USUARIO) |  | I | E | P |
+| Como desarrollador, quiero que quede organizado un repositorio de trabajo compartido para poder colaborar dentro del equipo (NO ES HISTORIA DE USUARIO) | P | P | E | P |
+| Como equipo, queremos establecer los objetivos a cumplir en el siguiente sprint (NO ES HISTORIA DE USUARIO) | I | E | E | I |
+| Como futuro jugador, quiero una descripción general del juego para saber de qué tratará (NO ES HISTORIA DE USUARIO) | P | P | P | P |
+| Como desarrollador del proyecto, quiero tener una idea clara del propósito y alcance de las mecánicas (NO ES HISTORIA DE USUARIO) | P | I | E | E |
+| Como diseñador, quiero contar con un boceto visual del juego (NO ES HISTORIA DE USUARIO) | P | I | E | P |
+| Como miembro del equipo, quiero que se establezca cómo se va a desarrollar el juego (NO ES HISTORIA DE USUARIO) | P | I | E | P |
 
 ## Usuario Persona 1 (Usuario Intensivo)
 
 | ID | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
 |----|----------------------------|----------|------------------------------|--------------|
-| Como jugador competitivo, quiero ver en todo momento mis recursos para optimizar mi economía y planificar rutas estratégicas | Usuario | I | P | P |
-| Como jugador experimentado, quiero un control preciso del personaje para explorar, alcanzar recursos y evaluar zonas de combate (REPETIDA) |  | I | P | I |
-| Como jugador competitivo, quiero mejorar y hacer más eficientes mis acciones para fortalecer ejército, edificios y recolección |  | I | I | E |
-| Como jugadora con experiencia en estrategia, quiero que mi personaje se ubique correctamente al inicio (REPETIDA) |  | E | P | P |
-| Como jugadora estratégica, quiero que el mapa refleje claramente áreas de combate y recursos | Usuario | I | P | P |
-| Como jugadora intensiva, quiero recibir feedback visual inmediato al recolectar recursos o interactuar con el mapa | Usuario | I | P | P |
-| Como jugador, quiero asignar aldeanos a tareas de recolección para automatizar la obtención de recursos | Usuario | P | I | P |
+| Como jugador competitivo, quiero ver en todo momento mis recursos para optimizar mi economía y planificar rutas estratégicas | I | I | P | P |
+| Como jugador experimentado, quiero un control preciso del personaje para explorar, alcanzar recursos y evaluar zonas de combate (REPETIDA) | P | I | P | I |
+| Como jugador competitivo, quiero mejorar y hacer más eficientes mis acciones para fortalecer ejército, edificios y recolección | E | I | I | E |
+| Como jugadora con experiencia en estrategia, quiero que mi personaje se ubique correctamente al inicio (REPETIDA) | P | E | P | P |
+| Como jugadora estratégica, quiero que el mapa refleje claramente áreas de combate y recursos | P | I | P | P |
+| Como jugadora intensiva, quiero recibir feedback visual inmediato al recolectar recursos o interactuar con el mapa | I | I | P | P |
+| Como jugador, quiero asignar aldeanos a tareas de recolección para automatizar la obtención de recursos | I | P | I | P |
 
 ## Usuario Persona 2 (Casual)
 
 | ID | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
 |----|----------------------------|----------|------------------------------|--------------|
-| Como jugadora casual, quiero ver la cantidad de cada recurso para saber qué funcionalidades puedo usar | Usuario | P | P | P |
+| Como jugadora casual, quiero ver la cantidad de cada recurso para saber qué funcionalidades puedo usar | P | P | P | P |
 | Como jugadora casual, quiero poder entrar al juego mediante un sistema de login | P | P | P | P |
 | Como jugadora casual, quiero poder declarar combate a mis enemigos | I | P | P | P |
 | Como jugador, quiero poder acceder al juego mediante un menú inicial que me permita jugar | P | P | P | P |
