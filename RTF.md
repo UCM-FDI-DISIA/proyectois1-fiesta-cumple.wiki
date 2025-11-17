@@ -28,12 +28,15 @@
 - No se especifica ningún tipo de revisión de la gestión de riesgos. Si los riesgos especificados siguen estando correctos se debería ver reflejado en la retrospectiva, igual que si hace falta cambiar algo. 
 - En la retrospectiva entrar más a fondo en la parte de que se ha hecho mal
 
-Nos han comentado lo siguiente:
-> * El contenido podría estar más equilibrado, ya que solo se desarrolllan algunos de los riesgos identificados en la tabla inicial
-> * Sería recomendable incluir un plan de contigencia para los riesgos relevantes que no se desarrollan
-> * Sería útil clasificar los riesgo por tipo para ayudar a priorizarlos
-> * Algunas medidas de gestión son genéricas y podrían detallarse más
-> * Es necesario concretar mejor los planes de contingencia, especificando qué se aplicaría si el riesgo finalmente ocurre
+**Revisor:** Scrable
+
+**Revisado:** Gestión de riesgos
+
+- El contenido podría estar más equilibrado, ya que solo se desarrolllan algunos de los riesgos identificados en la tabla inicial
+- Sería recomendable incluir un plan de contigencia para los riesgos relevantes que no se desarrollan
+- Sería útil clasificar los riesgo por tipo para ayudar a priorizarlos
+- Algunas medidas de gestión son genéricas y podrían detallarse más
+- Es necesario concretar mejor los planes de contingencia, especificando qué se aplicaría si el riesgo finalmente ocurre
 
 # Grupo Feudalia
 
