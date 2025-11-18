@@ -119,7 +119,7 @@ Para ello, hemos evaluado cada historia de usuario en una tabla:
 ## User Persona 3 (Usuario Tangencial)
 
 | Historia de usuario | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
-|----|:----------------------------:|:----------:|:------------------------------:|--------------:|
+|----|:----------------------------:|:----------:|:------------------------------:|:--------------:|
 | Como jugadora interesada en expansión de imperios, quiero ver claramente cómo crece mi imperio (NO ES HISTORIA DE USUARIO) | E | E | I | E |
 | Como jugadora que valora facilidad de uso, quiero una interfaz sencilla e intuitiva (NO ES HISTORIA DE USUARIO) | I | E | P | I |
 | Como jugador, quiero poder construir edificios como leñadores o mineros | P | E | E | I |
@@ -130,7 +130,7 @@ Para ello, hemos evaluado cada historia de usuario en una tabla:
 ## User Persona 4 (Usuario inexperimentado)
 
 | Historia de usuario | Independencia una de otras | Claridad | Relevancia para los clientes | Verificables |
-|----|:----------------------------:|:----------:|:------------------------------:|--------------:|
+|----|:----------------------------:|:----------:|:------------------------------:|:--------------:|
 | Como jugador sin experiencia, quiero un tutorial interactivo inicial | P | P | P | P |
 | Como jugador social, quiero tener partidas multijugador rápidas | I | P | P | P |
 | Como jugador, quiero recolectar recursos manualmente interactuando con los nodos | I | I | P | P |
