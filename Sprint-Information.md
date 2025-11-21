@@ -107,3 +107,11 @@ Dado que no podemos cambiar las fechas de exámenes a nuestro gusto, la única s
 - Implementar un sistema de puntos en los juegos
 - Implementar el juego de dos verdades y una mentira 
 - Definir gustos amorosos y filtrar la búsqueda de usuario según dicho criterio
+
+**Planificacion:**
+En este sprint nos hemos centrado principalmente en 3 historias de usuario:
+- Como usuario 1, quiero jugar a juegos cooperativos para poder conocer mas al usuario 2: centrada en el desarrollo e introduccion en la web del juego de dos verdades y una mentira. Al darle al botón de juegos ya existente en la ventana de chat se debe mostrar un desplegable con los dos juegos en vez de enviar la invitación del cuatro en raya. Después, de hacer click en uno de los dos juegos se envía una invitación de dicho juego, que debe mantener la funcionalidad actual. El juego de dos verdades y una mentira debe funcionar de forma que cada usuario escriba dos verdades y una mentira sobre si mismo, eligiendo cual es la mentira. Cuando ambos usuarios hayan enviado sus tres opciones, el otro usuario debe tener la opción de elegir la mentira, y al hacerlo saber la solución correcta y volver a la pantalla de chat.
+
+- Como usuario 1, quiero ganar puntos jugando con el usuario 2 para ver cómo de compatibles somos: se debe implementar un sistema que cada vez que se complete un juego con otro usuario sume puntos a ese chat para que cuanto más se juegue más puntos se tenga. Además, los puntos se deben mostrar en la ventana de chat para que los usuarios correspondientes puedan verlos.
+
+- Como usuario general, quiero definir mis intereses amorosos para poder encontrar una pareja adecuada para mi: se debe implementar un sistema tanto al crear como al modificar usuario para elegir los intereses amorosos entre hombre mujer y ambos. Ademas, en la lista de usuarios se deben mostrar solo perfiles que sean compatibles con tus gustos, para lo que se tiene que añadir la opcion de si eres hombre o mujer.
