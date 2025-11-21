@@ -16,11 +16,10 @@ En esta página se reflejará la información referida a cada sprint en particul
 
 **Sprint goal:**
 
-**Sprint review:**
+**Sprint review:**  
 En este sprint hemos desarrollado la arquitectura básica de la página web, así como un sistema de inicio de sesión local para poder crear y guardar usuarios. También se ha empezado a implementar una forma de guardar datos adicionales de cada usuario como nombre, hábitos o foto. 
 
-**Sprint retrospective:**
-
+**Sprint retrospective:**  
 Cosas a mejorar:
 - Hemos subestimado el tiempo que teníamos y hemos asignado al sprint 2 más tareas de las que hemos podido hacer.
 - Hemos usado poco github y las facilidades que ofrece, sobre todo el kanban del sprint y el calendario.
@@ -46,7 +45,7 @@ Además, de los riesgos tratados en la gestión de riesgos, hemos detectado que 
 - Hacer que nuestra web tenga un host online (se pueda acceder desde internet)
 - Tener un esquema de la interfaz sencillo e intuitivo
 
-**Sprint review:**
+**Sprint review:**  
 En este sprint hemos hecho una nueva página con el fin de sustituir a la anterior, y así poder tener un chat online y la posibilidad de almacenar los usuarios en línea, usando FireBase. Asimismo, hemos implementado un nuevo sistema mediante el cual se pide al usuario iniciar sesión o registrarse, para así poder ver la página con todos los botones. Hablando de los botones, estos han sido implementados de forma que abren diversas ventanas, como la Lista de Usuarios, el Chat, y el botón de perfil.
 
 Centrándonos en la Lista de Usuarios, se trata de una ventana que muestra todos los id de los usuarios existentes, al lado de cada nombre hemos configurado un botón para copiar el id sin complicaciones.
@@ -56,7 +55,7 @@ La información del perfil contiene un área de foto, una zona para escribir a m
 
 Finalmente, hemos buscado un nombre para la web, diseñado un logo y cambiado la paleta de colores.
 
-**Sprint retrospective:**
+**Sprint retrospective:**  
 A diferencia del sprint anterior, en el que habíamos subestimado el tamaño de las tareas y el tiempo que nos iban a tomar, hemos conseguido organizarnos de una manera más realista que nos ha permitido realizar todas las tareas de una manera satisfactoria. Tuvimos una reunión el Martes 28 de octubre de 2025 donde nos pusimos al día del trabajo que había hecho cada uno y pudimos cooperar de una manera bastante eficiente. No nos ha quedado ni una sola tarea por hacer, por tanto hemos aprovechado bien el tiempo y la organización realista con unas pocas historias de usuario que cumplir ha sido efectiva.
 
 Cosas a mejorar:
@@ -83,20 +82,20 @@ Además, hemos identificado que nuestra gestión de riesgos necesitaba algunos c
 - Crear un dominio para que la página web pueda ser accesible por todo el mundo como parte del control de calidad.
 - Arreglar la parte de las imágenes de los usuarios 
 
-**Sprint review**: En este sprint hemos terminado de pulir detalles visuales de la página de inicio, como los colores o la distribución de los botones para moverte por las distintas funciones más fácilmente. Además, hemos añadido la opción de jugar a distintos juegos dentro de los chats, por ahora se tratan del conecta 4 y 2 verdades y 1 mentira, para conocer más a la otra persona y entretenerte. Para seguir, hemos implementado la opción de añadir imágenes como foto de perfil para los usuarios y que así se conozcan. A continuación, conseguimos crear un dominio web para el acceso de cualquier persona a la página web. Para pulir los últimos detalles, hemos corregido algunos errores generados en el anterior sprint que no habían sido descubiertos, además de los que hemos encontrado en las nuevas implementaciones.
+**Sprint review**:  
+En este sprint hemos terminado de pulir detalles visuales de la página de inicio, como los colores o la distribución de los botones para moverte por las distintas funciones más fácilmente. Además, hemos añadido la opción de jugar a distintos juegos dentro de los chats, por ahora se tratan del conecta 4 y 2 verdades y 1 mentira, para conocer más a la otra persona y entretenerte. Para seguir, hemos implementado la opción de añadir imágenes como foto de perfil para los usuarios y que así se conozcan. A continuación, conseguimos crear un dominio web para el acceso de cualquier persona a la página web. Para pulir los últimos detalles, hemos corregido algunos errores generados en el anterior sprint que no habían sido descubiertos, además de los que hemos encontrado en las nuevas implementaciones.
 
 Finalmente, hemos cambiado las historias de usuarios, tras votar un cambio en las ideas principales de la página web. Hemos decidido cancelar la necesidad de jugar un mínimo de partidas antes de poder hablar con un usuario, al ser el principal objetivo de la página conocer a otras personas, no jugar con ellas.
 
-**Sprint retrospective**: Durante este sprint hemos logrado cumplir nuestros objetivos, sin embargo, y como teníamos previsto en la gestión de riesgos, los exámenes de otras asignaturas han dificultado, sobre todo, la posibilidad de trabajar todos juntos al mismo tiempo, o hacer los daily meetings que solemos hacer en la cafetería para hablar de qué ha hecho cada uno hasta ahora. Este inconveniente ha generado mucha falta de comunicación, que por suerte no ha causado muchos problemas, pero influía en la fluidez del trabajo.
+**Sprint retrospective**:  
+Durante este sprint hemos logrado cumplir nuestros objetivos, sin embargo, y como teníamos previsto en la gestión de riesgos, los exámenes de otras asignaturas han dificultado, sobre todo, la posibilidad de trabajar todos juntos al mismo tiempo, o hacer los daily meetings que solemos hacer en la cafetería para hablar de qué ha hecho cada uno hasta ahora. Este inconveniente ha generado mucha falta de comunicación, que por suerte no ha causado muchos problemas, pero influía en la fluidez del trabajo.
 
-Cosas a mejorar:
-
+Cosas a mejorar:  
 Falta de comunicación a la hora de repartirse las tareas.
 Pocos daily-meetings durante los sprints, que se traduce en falta de coordinación dentro del equipo.
 Intervalos de poco trabajo durante fechas de exámenes.
 
-Como mejorarlas:
-
+Como mejorarlas:  
 Dado que no podemos cambiar las fechas de exámenes a nuestro gusto, la única solución posible es realizar reuniones telemáticas durante las fechas más densas de trabajo. Esto podrá solucionar el problema principal que hemos encontrado durante este sprint. Además, de usar las horas libres entre clases para hacer reuniones muy breves, que a pesar de su corta duración ayudan a la hora de ponerse de acuerdo en ciertas decisiones y tareas.
 
 ***
@@ -110,14 +109,14 @@ Dado que no podemos cambiar las fechas de exámenes a nuestro gusto, la única s
 
 **Planificación:**
 En este sprint nos hemos centrado principalmente en 3 historias de usuario:
-- Como usuario 1, quiero jugar a juegos cooperativos para poder conocer mas al usuario 2: centrada en el desarrollo e introducción en la web del juego de dos verdades y una mentira. Al darle al botón de juegos ya existente en la ventana de chat se debe mostrar un desplegable con los dos juegos en vez de enviar la invitación del cuatro en raya. Después, de hacer click en uno de los dos juegos se envía una invitación de dicho juego, que debe mantener la funcionalidad actual. El juego debe funcionar de forma que cada usuario escriba dos verdades y una mentira sobre si mismo, eligiendo cual es la mentira. Cuando ambos usuarios hayan enviado sus tres opciones, el otro usuario debe tener la opción de elegir la mentira, y al hacerlo saber la solución correcta y volver a la pantalla de chat.
+- Como usuario 1, quiero jugar a juegos cooperativos para poder conocer mas al usuario 2: centrada en el desarrollo e introducción en la web del juego de dos verdades y una mentira. Al darle al botón de juegos ya existente en la ventana de chat se debe mostrar un desplegable con los dos juegos en vez de enviar la invitación del cuatro en raya. Después, de hacer click en uno de los dos juegos se envía una invitación de dicho juego, que debe mantener la funcionalidad actual. El juego debe funcionar de forma que cada usuario escriba dos verdades y una mentira sobre si mismo, eligiendo cual es la mentira. Cuando ambos usuarios hayan enviado sus tres opciones, el otro usuario debe tener la opción de elegir la mentira, y al hacerlo saber la solución correcta y volver a la pantalla de chat.  
 Con el mvp ya alcanzado esto pretende ampliar una de las dos partes principales de la página web, que son los juegos y la función de chatear. Queremos que haya varias opciones diferentes de juegos para que no se hagan repetitivos y siga siendo divertido jugar a los mismo durante un tiempo.
 
-- Como usuario 1, quiero ganar puntos jugando con el usuario 2 para ver cómo de compatibles somos: se debe implementar un sistema que cada vez que se complete un juego con otro usuario sume puntos a ese chat para que cuanto más se juegue más puntos se tenga. Además, los puntos se deben mostrar en la ventana de chat para que los usuarios correspondientes puedan verlos.
+- Como usuario 1, quiero ganar puntos jugando con el usuario 2 para ver cómo de compatibles somos: se debe implementar un sistema que cada vez que se complete un juego con otro usuario sume puntos a ese chat para que cuanto más se juegue más puntos se tenga. Además, los puntos se deben mostrar en la ventana de chat para que los usuarios correspondientes puedan verlos.  
 Al igual que la historia anterior, esta pretende ampliar la parte de jugabilidad para que sea más llamativa. Además se enfoca más a la parte de encontrar a tu pareja ideal con un sistema para ver claramente con qué personas conectas mejor.
 
 - Como usuario general, quiero definir mis intereses amorosos para poder encontrar una pareja adecuada para mi: se debe implementar un sistema tanto al crear como al modificar usuario para elegir los intereses amorosos entre hombre mujer y ambos. Además, en la lista de usuarios se deben mostrar solo perfiles que sean compatibles con tus gustos, para lo que se tiene que añadir la opción de si eres hombre o mujer.
 Esta es una parte esencial de la página web, para que cada usuario tenga una experiencia mucho más personalizada. 
 
-Además aunque no se trate de una historia de usuario existente, nos hemos propuesto refactorizar la lista de usuarios para que tenga un formato más llamativo. Para ello queremos cambiar el nombre a "Descubre gente", así como mostrar a los usuarios en cuadrados grandes en vez de cada uno en una línea, con la foto mucho más visible. También hemos planteado la idea de cambiar el botón de copiar nombre por uno de chatear directamente, para que sea más cómodo. 
+Además aunque no se trate de una historia de usuario existente, nos hemos propuesto refactorizar la lista de usuarios para que tenga un formato más llamativo. Para ello queremos cambiar el nombre a "Descubre gente", así como mostrar a los usuarios en cuadrados grandes en vez de cada uno en una línea, con la foto mucho más visible. También hemos planteado la idea de cambiar el botón de copiar nombre por uno de chatear directamente, para que sea más cómodo.  
 Por último, revisaremos los documentos del github según lo comentado en las rtfs del sprint anterior. También arreglaremos algunos errores que detectamos pero no nos dio tiempo a tratar, y seguiremos desarrollando pruebas unitarias para nuestro código. 
