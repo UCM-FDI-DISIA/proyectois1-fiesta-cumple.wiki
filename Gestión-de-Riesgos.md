@@ -36,7 +36,7 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 **3.1.2 Supervisión:** Revisar periódicamente el progreso de cada miembro para detectar dificultades técnicas y reasignar tareas si es necesario.
 
-**3.1.3 Gestión:** En caso de que un miembro no pueda alcanzar el nivel requerido, redistribuir su carga hacia otros miembros y centrar su participación en áreas de menor complejidad técnica.
+**3.1.3 Gestión:** Si después de 1 semana del último sprint, un miembro no puede alcanzar el nivel requerido, se redistribuirán sus tareas críticas a otros miembros y se le asignarán tareas de menor complejidad técnica, tales como documentación, testing, etc.
 
 ### 3.2 Riesgo 2 - No poder implementar la parte de juegos cooperativos en línea
 
@@ -44,7 +44,7 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 **3.2.2 Supervisión:** Establecer hitos específicos para la comunicación cliente-servidor y realizar revisiones semanales del estado de la conexión y sincronización.
 
-**3.2.3 Gestión:** Si el sistema cooperativo no se logra implementar a tiempo, ofrecer una versión alternativa offline o de turnos locales que mantenga la jugabilidad esencial.
+**3.2.3 Gestión:** Si para el sprint 4 el sistema cooperativo no se logra implementar a tiempo, se activará el plan alternativa: ofrecer un modo local, offline, por turnos en un mismo dispositivo, manteniendo la jugabilidad base pero eliminando la conectividad online.
 
 ### 3.3 Riesgo 3 - Falta de tiempo para poder desarrollar el software necesario en el cuatrimestre
 
@@ -52,7 +52,7 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 **3.3.2 Supervisión:** Revisar semanalmente el progreso del proyecto durante las reuniones de equipo y comparar el avance real con la planificación inicial.
 
-**3.3.3 Gestión:** Si se detecta retraso significativo, reducir el alcance del proyecto eliminando funcionalidades secundarias o simplificando características sin comprometer la funcionalidad principal, priorizando funciones clasificadas como _Must_
+**3.3.3 Gestión:** Si se detecta retraso significativo (superior al 30% en cualquier sprint), se eliminarán 3 funcionalidades secundarias (2 _Could_ y 1 _Should_), seleccionadas por votación del equipo basándose en el valor que aporta para el producto, todas las _Won't_ y se eliminarán características que no comprometan la funcionalidad principal, priorizando funciones clasificadas como _Must_. Además, el equipo se dedicará 3 horas extra cada semana hasta recuperar el cronograma.
 
 ### 3.6 Riesgo 6 - Mala estimación del tiempo necesario o el tamaño de desarrollo de una historia de usuario
 
@@ -60,7 +60,7 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 **3.6.2 Supervisión:** Evaluar al final de cada sprint si las estimaciones fueron realistas y ajustar la metodología en función de los resultados obtenidos.
 
-**3.6.3 Gestión:** Si se detecta una desviación considerable, reestructurar el backlog priorizando funcionalidades "Must" y aplazando tareas "Should" o "Won't".
+**3.6.3 Gestión:** Si en dos sprints consecutivos se detecta una desviación considerable (<70% completitud), se reestructurará el backlog priorizando funcionalidades "Must", se aplazarán las tareas _Should_ y _Could_ menos prioritarias y se eliminarán las _Won't_
 
 ### 3.7 Riesgo 7 - Que todo el equipo tenga menos tiempo por motivo de exámenes o entregas
 
@@ -68,7 +68,7 @@ Este apartado de gestión de riesgos tiene como objetivo identificar, analizar y
 
 **3.7.2 Supervisión:** Revisar que la mayoría de las tareas propuestas dentro de un sprint se hayan podido terminar.
 
-**3.7.3 Gestión:** Si al finalizar un sprint muchas de las tareas han quedado inacabadas por falta de tiempo debido a exámenes, se establecerá para el siguiente sprint la cantidad proporcional de tareas hechas, basándonos en el tamaño adjudicado a las mismas.
+**3.7.3 Gestión:** Durante periodos de exámenes, la carga de trabajo se reducirá al 50%, enfocándose únicamente en resolver deuda técnica y bugs críticos, sin desarollar niguna nueva funcionalidad que no sea _Must_. Si el retraso que provoca este riesgo es significativo, se implementará la gestión del riesgo 3.3
 
 ## 4. Planificación temporal
 Para poder controlar y evitar los riesgos seleccionados, al inicio de los sprints revisaremos el estado de dichos riesgos para poder actuar en caso de que alguno esté sucediendo. Esto se hará a la vez que la retrospectiva y la planificación del sprint, cada dos viernes después de clase.
