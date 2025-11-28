@@ -148,4 +148,12 @@ Como mejorarlas:
 
 **Planificación**
 En este sprint, nos vamos a centrar principalmente en 3 historias de usuario: 
-- Como usuario, quiero que mi perfil tenga una contraseña para poder poner la cuenta en distintos aparatos: Al principio, queremos que te pida una contraseña al registrar un usuario para poder 
+- Como usuario, quiero que mi perfil tenga una contraseña para poder poner la cuenta en distintos aparatos: pretendemos conseguir que al registrar un usuario te pida una contraseña, de esa manera, a dicho usuario se le queda una contraseña asociada, que necesitarás a la hora de iniciar sesión. Con esto queremos garantizar la privacidad y seguridad de cada usuario.
+En la mini ventana de registrar aparecerá un campo de contraseña, que estará codificada. Análogo en la de iniciar sesión.
+
+- Como usuario, quiero desbloquear nuevas funcionalidades al conseguir puntos, para conocer más a otra persona: Vamos a añadir opciones que solo se desbloquean al alcanzar cierta cantidad de puntos.
+Por ejemplo, ciertas características de cada usuario, como el peso o la estatura. Para ello, antes de conseguir la cantidad de puntos necesarios, en la parte de ver perfil, no aparecerán dichas características. Una vez consigan los puntos, se actualizará.
+Por otra parte, a cada usuario se le pedirá como mínimo subir dos fotos a su perfil. De esos solo se mostrará una como foto de perfil, mientras que la otra únicamente se desbloqueará al alcanzar los puntos necesarios.
+
+- Como usuario versátil, quiero que la página web funcione y se vea igual en todos los dispositivos: la interfaz de la página web se adaptará al dispositivo que esté usando el usuario, para evitar errores visuales y estéticos. Haremos que el tamaño de los widgets decorativos y la mini ventana de bienvenido se adapte al tamaño de cada dispositivo, para que se mantenga la estética de la página principal.
+
