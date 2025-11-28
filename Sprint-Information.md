@@ -122,5 +122,14 @@ Además aunque no se trate de una historia de usuario existente, nos hemos propu
 Por último, revisaremos los documentos del github según lo comentado en las rtfs del sprint anterior. También arreglaremos algunos errores que detectamos pero no nos dio tiempo a tratar, y seguiremos desarrollando pruebas unitarias para nuestro código. 
 
 **Sprint review:**
+Durante este sprint, hemos finalizado todas las tareas que nos hemos planteado.
+En cuanto a la sección de juegos, hemos implementado un sistema de puntos, que, tras finalizar una partida se suman los puntos correspondientes y se muestran los puntos totales en un banner dentro del chat. 
+Además, hemos añadido un nuevo juego, el de dos verdades y una mentira. Pulsando el botón de juego que se encuentra dentro del chat, se crea la solicitud, en el que el usuario escribe los enunciados y elige cuál es la mentira. Será misión del otro usuario elegir cuál proposición cree que es la mentira, una vez enviada la solución se sumarán los puntos correspondientes.
+
+Por otra parte, hemos mejorado la estética de la interfaz, cambiando la estructura de la página principal y añadiendo widgets decorativos. Además de eso, hemos añadido easter eggs en toda la página web, para hacerla más apelativa y entretenida. 
+
+En cuanto al sistema del scroll, hemos mejorado el sistema de descubrir personas. Para ello hemos añadido para cada perfil un campo de género y gustos e intereses. Con esto, se filtra la búsqueda automáticamente según los intereses de cada uno, y solo muestra los usuarios que correspondan con tus gustos.
+
+Finalmente, hemos aplicado las opiniones y las recomendaciones y opiniones que nos han comentado los otros grupos en sus RTF.
 
 **Sprint retrospective:**
