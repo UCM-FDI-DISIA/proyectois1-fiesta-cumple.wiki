@@ -121,7 +121,7 @@ Esta es una parte esencial de la página web, para que cada usuario tenga una ex
 Además aunque no se trate de una historia de usuario existente, nos hemos propuesto refactorizar la lista de usuarios para que tenga un formato más llamativo. Para ello queremos cambiar el nombre a "Descubre gente", así como mostrar a los usuarios en cuadrados grandes en vez de cada uno en una línea, con la foto mucho más visible. También hemos planteado la idea de cambiar el botón de copiar nombre por uno de chatear directamente, para que sea más cómodo.  
 Por último, revisaremos los documentos del github según lo comentado en las rtfs del sprint anterior. También arreglaremos algunos errores que detectamos pero no nos dio tiempo a tratar, y seguiremos desarrollando pruebas unitarias para nuestro código. 
 
-**Sprint review:**
+**Sprint review:**  
 Durante este sprint, hemos finalizado todas las tareas que nos hemos planteado.
 En cuanto a la sección de juegos, hemos implementado un sistema de puntos, que, tras finalizar una partida se suman los puntos correspondientes y se muestran los puntos totales en un banner dentro del chat. 
 Además, hemos añadido un nuevo juego, el de dos verdades y una mentira. Pulsando el botón de juego que se encuentra dentro del chat, se crea la solicitud, en el que el usuario escribe los enunciados y elige cuál es la mentira. Será misión del otro usuario elegir cuál proposición cree que es la mentira, una vez enviada la solución se sumarán los puntos correspondientes.
@@ -132,7 +132,7 @@ En cuanto al sistema del scroll, hemos mejorado el sistema de descubrir personas
 
 Finalmente, hemos aplicado las opiniones y las recomendaciones y opiniones que nos han comentado los otros grupos en sus RTF.
 
-**Sprint retrospective:**
+**Sprint retrospective:**  
 En este sprint hemos conseguido completar todas las tareas propuestas sin que nos sobrara demasiado tiempo, y hemos conseguido progresar significativamente en la página web. Crear la planificación detallada al inicio del sprint nos ha ayudado a organizarnos mejor con las tareas para ver cuáles podían hacerse en paralelo para progresar más. Además, se nota como la autoasignación de tareas va mejorando dentro del grupo, lo que se refleja en la productividad del grupo. Por último, el tamaño y duración estimado de las tareas cada vez es más adecuado, lo que ayuda a la hora de no dejar tareas a medias. 
 
 Cosas a mejorar:
