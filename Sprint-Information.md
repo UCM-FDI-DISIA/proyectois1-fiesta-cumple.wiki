@@ -132,7 +132,8 @@ En cuanto al sistema del scroll, hemos mejorado el sistema de descubrir personas
 
 Finalmente, hemos aplicado las opiniones y las recomendaciones y opiniones que nos han comentado los otros grupos en sus RTF.
 
-**Sprint retrospective:**En este sprint hemos conseguido completar todas las tareas propuestas sin que nos sobrara demasiado tiempo, y hemos conseguido progresar significativamente en la página web. Crear la planificación detallada al inicio del sprint nos ha ayudado a organizarnos mejor con las tareas para ver cuáles podían hacerse en paralelo para progresar más. Además, se nota como la autoasignación de tareas va mejorando dentro del grupo, lo que se refleja en la productividad del grupo. Por último, el tamaño y duración estimado de las tareas cada vez es más adecuado, lo que ayuda a la hora de no dejar tareas a medias. 
+**Sprint retrospective:**
+En este sprint hemos conseguido completar todas las tareas propuestas sin que nos sobrara demasiado tiempo, y hemos conseguido progresar significativamente en la página web. Crear la planificación detallada al inicio del sprint nos ha ayudado a organizarnos mejor con las tareas para ver cuáles podían hacerse en paralelo para progresar más. Además, se nota como la autoasignación de tareas va mejorando dentro del grupo, lo que se refleja en la productividad del grupo. Por último, el tamaño y duración estimado de las tareas cada vez es más adecuado, lo que ayuda a la hora de no dejar tareas a medias. 
 
 Cosas a mejorar:
 - A la hora de hacer el merge con el dos verdades y una mentira, hubo errores en el github que no supimos como tratar, que se tradujeron en marcas automáticas del github en el código que no sabíamos que estaban ahí y nos costó identificar como problema. 
