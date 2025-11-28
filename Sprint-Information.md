@@ -82,12 +82,12 @@ Además, hemos identificado que nuestra gestión de riesgos necesitaba algunos c
 - Crear un dominio para que la página web pueda ser accesible por todo el mundo como parte del control de calidad.
 - Arreglar la parte de las imágenes de los usuarios 
 
-**Sprint review**:  
+**Sprint review:**  
 En este sprint hemos terminado de pulir detalles visuales de la página de inicio, como los colores o la distribución de los botones para moverte por las distintas funciones más fácilmente. Además, hemos añadido la opción de jugar a distintos juegos dentro de los chats, por ahora se tratan del conecta 4 y 2 verdades y 1 mentira, para conocer más a la otra persona y entretenerte. Para seguir, hemos implementado la opción de añadir imágenes como foto de perfil para los usuarios y que así se conozcan. A continuación, conseguimos crear un dominio web para el acceso de cualquier persona a la página web. Para pulir los últimos detalles, hemos corregido algunos errores generados en el anterior sprint que no habían sido descubiertos, además de los que hemos encontrado en las nuevas implementaciones.
 
 Finalmente, hemos cambiado las historias de usuarios, tras votar un cambio en las ideas principales de la página web. Hemos decidido cancelar la necesidad de jugar un mínimo de partidas antes de poder hablar con un usuario, al ser el principal objetivo de la página conocer a otras personas, no jugar con ellas.
 
-**Sprint retrospective**:  
+**Sprint retrospective:**
 Durante este sprint hemos logrado cumplir nuestros objetivos, sin embargo, y como teníamos previsto en la gestión de riesgos, los exámenes de otras asignaturas han dificultado, sobre todo, la posibilidad de trabajar todos juntos al mismo tiempo, o hacer los daily meetings que solemos hacer en la cafetería para hablar de qué ha hecho cada uno hasta ahora. Este inconveniente ha generado mucha falta de comunicación, que por suerte no ha causado muchos problemas, pero influía en la fluidez del trabajo.
 
 Cosas a mejorar:  
@@ -120,3 +120,7 @@ Esta es una parte esencial de la página web, para que cada usuario tenga una ex
 
 Además aunque no se trate de una historia de usuario existente, nos hemos propuesto refactorizar la lista de usuarios para que tenga un formato más llamativo. Para ello queremos cambiar el nombre a "Descubre gente", así como mostrar a los usuarios en cuadrados grandes en vez de cada uno en una línea, con la foto mucho más visible. También hemos planteado la idea de cambiar el botón de copiar nombre por uno de chatear directamente, para que sea más cómodo.  
 Por último, revisaremos los documentos del github según lo comentado en las rtfs del sprint anterior. También arreglaremos algunos errores que detectamos pero no nos dio tiempo a tratar, y seguiremos desarrollando pruebas unitarias para nuestro código. 
+
+**Sprint review:**
+
+**Sprint retrospective:**
