@@ -144,7 +144,12 @@ Como mejorarlas:
 ***
 
 ## Sprint 6
-**Sprint goal:** 
+**Sprint goal:**  
+- Introducir el sistema de contraseña
+- Borrar cuenta
+- Poder eliminar usuarios
+- Tener una gran cantidad de usuarios registrados para poder hacer pruebas
+- Desbloquear cosas con el sistema de puntos
 
 **Planificación**
 En este sprint, nos vamos a centrar principalmente en 3 historias de usuario: 
