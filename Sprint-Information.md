@@ -145,3 +145,7 @@ Como mejorarlas:
 
 ## Sprint 6
 **Sprint goal:** 
+
+**Planificación**
+En este sprint, nos vamos a centrar principalmente en 3 historias de usuario: 
+- Como usuario, quiero que mi perfil tenga una contraseña para poder poner la cuenta en distintos aparatos: Al principio, queremos que te pida una contraseña al registrar un usuario para poder 
