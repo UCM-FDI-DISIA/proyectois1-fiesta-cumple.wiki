@@ -87,7 +87,7 @@ En este sprint hemos terminado de pulir detalles visuales de la página de inici
 
 Finalmente, hemos cambiado las historias de usuarios, tras votar un cambio en las ideas principales de la página web. Hemos decidido cancelar la necesidad de jugar un mínimo de partidas antes de poder hablar con un usuario, al ser el principal objetivo de la página conocer a otras personas, no jugar con ellas.
 
-**Sprint retrospective:**
+**Sprint retrospective:**  
 Durante este sprint hemos logrado cumplir nuestros objetivos, sin embargo, y como teníamos previsto en la gestión de riesgos, los exámenes de otras asignaturas han dificultado, sobre todo, la posibilidad de trabajar todos juntos al mismo tiempo, o hacer los daily meetings que solemos hacer en la cafetería para hablar de qué ha hecho cada uno hasta ahora. Este inconveniente ha generado mucha falta de comunicación, que por suerte no ha causado muchos problemas, pero influía en la fluidez del trabajo.
 
 Cosas a mejorar:  
