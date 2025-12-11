@@ -1,7 +1,0 @@
-El producto mínimo viable de nuestro trabajo consiste en tener una página web funcional con las mínimas características necesarias para que se pueda realizar claramente la comunicación entre los usuarios de la web. Para ello, necesitaría, como mínimo, una pantalla de inicio y un apartado de chat para mandar mensajes entre los usuarios. Además, también es crucial un buscador (incluido en el apartado de los mensajes), para encontrar perfiles de otros usuarios dentro de la propia web (sin filtro o algoritmos de compatibilidad). Una vez elegido un perfil, el usuario solo tendrá la oportunidad de interactuar con él mediante el chat (no existiría algún apartado de "no me interesa este perfil", "match", etc). No existiría la habilidad de mandar fotos, stickers o emoticonos. 
-
-En el propio chat, aparte de los mensajes entre usuarios, tendrían la opción de jugar a un juego básico de preguntas para romper el hielo. No existiría la opción de jugar a juegos cooperativos.
-
-Dentro del buscador, los perfiles serán simples e inmodificables, una vez creas tu cuenta dentro de la web se te pedirá una foto, tu nombre y una pequeña descripción, para que tu perfil se muestre en el buscador.
-
-No habrá moderación tanto en los chats como en los perfiles que se muestren en el apartado de buscador ni capacidad de denunciar algún tipo de acoso o intimidación mediante mensajes.
