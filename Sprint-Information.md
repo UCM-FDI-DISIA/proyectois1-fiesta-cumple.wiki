@@ -162,3 +162,6 @@ Por otra parte, a cada usuario se le pedirá como mínimo subir dos fotos a su p
 
 - Como usuario versátil, quiero que la página web funcione y se vea igual en todos los dispositivos: la interfaz de la página web se adaptará al dispositivo que esté usando el usuario, para evitar errores visuales y estéticos. Haremos que el tamaño de los widgets decorativos y la mini ventana de bienvenido se adapte al tamaño de cada dispositivo, para que se mantenga la estética de la página principal.
 
+Además, queremos que el producto esté cerrado y funcional, por lo que nos centraremos en solucionar posibles errores y aspectos de la página web para conseguir un resultado final más pulido. Así, revisaremos qué pasa al cambiar los gustos, limitaremos peso y alturas para no poder introducir valores irracionales, y solucionaremos errores visuales como la foto de la ventana de chat al entrar por primera vez en la página web. También permitiremos iniciar sesión con el nombre de usuario en vez de con el email, e introduciremos 100 usuarios a firebase para ver cómo se comporta la página web bajo un flujo de datos más grande.
+
+
