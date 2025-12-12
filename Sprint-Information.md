@@ -167,5 +167,10 @@ Además, queremos que el producto esté cerrado y funcional, por lo que nos cent
 **Sprint review:**  
 
 **Sprint retrospective:**  
+En este último sprint hemos conseguido completar también todas las tareas que nos propusimos en un principio, por lo que podemos decir que en el estado actual hemos ganado bastante experiencia a la hora de estimar la cantidad de trabajo que podemos realizar y el tamaño de cada tarea. Otra cosa en la que hemos notado una mejora significativa es en la autoasignación de tareas, de forma que ya no hacemos trabajo duplicado en ningún momento. Además, hicimos bien al tener muy en cuenta a la hora de planificar el sprint la presentación del proyecto y la realización de la memoria que iban a consumir bastante tiempo en relación con otras tareas. Por último, hemos mejorado respecto al sprint anterior la forma de realizar los merges, consiguiendo hacerlos a mano y que github no añadiera marcas que luego causaran errores.
 
+Cosas a mejorar:  
+- Aunque hayamos mejorado la forma de hacer los merges, todavía no conocemos bien cómo funciona del todo, por lo que ha habido bastantes problemas de desinformación y no saber cómo hacer las cosas. 
 
+Cómo mejorarlas:  
+- Para futuros proyectos, investigar sobre los detalles del merge de github y sus funcionalidades (al menos las principales) para juntar nuestro trabajo de forma mucho más ágil.
