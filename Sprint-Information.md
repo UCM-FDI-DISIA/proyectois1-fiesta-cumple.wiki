@@ -146,8 +146,8 @@ Como mejorarlas:
 ## Sprint 6
 **Sprint goal:**  
 - Introducir el sistema de contraseña
-- Borrar cuenta
-- Poder eliminar usuarios
+- Borrar cuentas en el firebase
+- Poder eliminar y bloquear usuarios
 - Tener una gran cantidad de usuarios registrados para poder hacer pruebas
 - Desbloquear cosas con el sistema de puntos
 
