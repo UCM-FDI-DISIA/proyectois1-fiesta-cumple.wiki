@@ -165,6 +165,15 @@ Por otra parte, a cada usuario se le pedirá como mínimo subir dos fotos a su p
 Además, queremos que el producto esté cerrado y funcional, por lo que nos centraremos en solucionar posibles errores y aspectos de la página web para conseguir un resultado final más pulido. Así, revisaremos qué pasa al cambiar los gustos, limitaremos peso y alturas para no poder introducir valores irracionales, y solucionaremos errores visuales como la foto de la ventana de chat al entrar por primera vez en la página web. También permitiremos iniciar sesión con el nombre de usuario en vez de con el email, e introduciremos 100 usuarios a firebase para ver cómo se comporta la página web bajo un flujo de datos más grande.
 
 **Sprint review:**  
+Durante este sprint hemos logrado finalizar todas las tareas propuestas, terminando así con todas los requisitos que teníamos en nuestro MVP, además de muchas otras implementaciones adicionales. La página web ha mejorado exponencialmente en detalles que mejoran la comodidad y versatilidad de algunas funciones esenciales para el confort de los usuarios. Al principio del sprint decidimos hacer una planificación como veníamos haciendo últimamente, lo cual siempre ha sido una mejora en organización y orden en la realización de las tareas, y en esta ocasión, no ha sido distinto. Esta planificación fue ambiciosa, aún así, hemos sido capaces de realizar todo lo que nos propusimos con éxito.
+
+En este sprint hemos añadido una mayor funcionalidad a los puntos para ver más información de los usuarios con los que interactuas, como puede ser altura, otra foto, etc.
+
+Hemos añadido la opción de bloquear y desbloquear a otros usuarios en caso de no querer interactuar con ellos. Junto a esta  opción, hemos añadido también la opción de poder borrar tu cuenta en caso de no querer seguir usando la web.
+
+En el apartado de creación de cuentas e inicio de sesión, hemos implementado las contraseñas, para hacer más seguros los perfiles. Además, para poner a prueba la capacidad del servidor, hemos añadido 100 usuarios con un script, teniendo un resultado exitoso.
+
+Para finalizar, en este sprint hemos hecho la presentación de la defensa final del proyecto, junto a la memoria del trabajo, la cual está casi finalizada a falta de algunos detalles.
 
 **Sprint retrospective:**  
 En este último sprint hemos conseguido completar también todas las tareas que nos propusimos en un principio, por lo que podemos decir que en el estado actual hemos ganado bastante experiencia a la hora de estimar la cantidad de trabajo que podemos realizar y el tamaño de cada tarea. Otra cosa en la que hemos notado una mejora significativa es en la autoasignación de tareas, de forma que ya no hacemos trabajo duplicado en ningún momento. Además, hicimos bien al tener muy en cuenta a la hora de planificar el sprint la presentación del proyecto y la realización de la memoria que iban a consumir bastante tiempo en relación con otras tareas. Por último, hemos mejorado respecto al sprint anterior la forma de realizar los merges, consiguiendo hacerlos a mano y que github no añadiera marcas que luego causaran errores.
